@@ -35,7 +35,7 @@ const place = country(a.country, lang);
 			</ul>
 			{a.textLang !== lang && <p class="pending">{t.pending}</p>}
 			<div class="prose" lang={a.textLang} set:html={render(a.text.review ?? '', lang)} />
-			{a.url && <p class="listen"><a href={a.url} rel="noopener">{t.listen(host(a.url))}</a></p>}
+			<p class="listen">{a.url && <a href={a.url} rel="noopener">{t.listen(host(a.url))}</a>}<a class="invite" href={`${href(lang, 'guestbook/')}?about=${encodeURIComponent(`${a.artist}, ${a.album}`)}`} rel="nofollow">{t.invite}</a></p>
 			{notes.length > 0 && (
 				<section class="notes" aria-labelledby="notes">
 					<div class="title">
@@ -84,7 +84,7 @@ const place = country(a.country, lang);
 	.facts { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; margin: 1rem 0 1.8rem; }
 	.body > .prose { font-size: 1.25rem; }
 	.pending { background: var(--sheet); border-left: 4px solid var(--track); padding: .6rem .9rem; margin-bottom: 1.4rem; }
-	.listen { margin-top: 1.5rem; font-weight: 600; }
+	.listen { display: flex; flex-wrap: wrap; gap: .5rem 1.8rem; margin-top: 1.5rem; font-weight: 600; } .invite { font-weight: 400; color: var(--muted); }
 	.notes { margin-top: 3rem; padding: 1.5rem 1.6rem 1.75rem; background: var(--sheet); }
 	.notes h2 { font-size: 1.5rem; } .title { display: flex; align-items: center; gap: .3rem; position: relative; }
 	.hint button { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; padding: 0; border: 0; background: none; color: var(--muted); cursor: help; } .hint button:hover { color: var(--ink); }
