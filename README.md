@@ -1,34 +1,50 @@
 # Guest Listener
 
-Музыкальный дневник: альбомы, маршруты, два языка. Astro, статический сайт.
+**Visiting albums whole, one world at a time.**
 
-## Посмотреть у себя
+Albums have guest musicians. I'm the guest who listens: I step into a world someone has made, stay until the last note, and write down what it was like in there.
 
-    npm install
-    npm run dev
+**Read it: [dimoonchepe.github.io/guest-listener](https://dimoonchepe.github.io/guest-listener/)** (also [in Russian](https://dimoonchepe.github.io/guest-listener/ru/))
 
-Открой http://localhost:4321/guest-listener/ (русская версия в `/guest-listener/ru/`).
+![The home page: four listening routes with their progress, and the listening diary below](docs/screenshot.png)
 
-## Как появляется новый отзыв
+## What's inside
 
-1. Отзыв и запись в журнале маршрута попадают в Obsidian, как обычно.
-2. `npm run sync -- "/home/chubarada/Documents/My Brain"` забирает из хранилища тексты, оценки, прогресс и обложки. В хранилище ничего не пишет. В конце показывает, каких переводов не хватает и какие устарели.
-3. Переводы лежат в `src/content/albums/en` и `src/content/journeys/en`. После перевода: `npm run stamp -- <имя-файла-без-расширения>`, это отметка «перевод соответствует текущему русскому тексту».
-4. `npm run check` сверит переводы с оригиналом.
-5. Посмотри `npm run dev`, потом `npm run ship`: проверка, сборка, коммит и пуш одной командой. GitHub Actions опубликует сайт.
+- **Albums.** A short, personal note on every album I listen to from start to finish. Not reviews in the strict sense: I note what I heard and whether I want to come back.
+- **Routes.** Paths that tie albums together: the roots of a genre, someone's best-of-the-year list, my own backlog. Each one shows how far I've got and what comes next.
+- **Background.** Facts about the album and what critics say, kept apart from my own words.
+- **Two languages.** Everything is in English and Russian.
 
-Шаги 2-4 делает скилл `guest-listener`.
+You can follow along by RSS: [English](https://dimoonchepe.github.io/guest-listener/rss.xml), [Russian](https://dimoonchepe.github.io/guest-listener/ru/rss.xml).
 
-Русские файлы руками не правим: главный экземпляр живёт в Obsidian, следующая синхронизация всё перезапишет.
+## Who writes what
 
-## Что публикуется
+The impressions are mine, and I write them in Russian. Claude, an AI model by Anthropic, helps me tidy them up, translates them into English and compiles the background notes. It also wrote most of the code here, working from my ideas and corrections.
 
-- Альбомы из журналов заметок с категорией `[[Music Journey]]`. Альбом вне маршрутов можно добавить свойством `Blog: true`.
-- Отзыв, контекст, пресса, вывод, источники. Локальные пути из `Folder` не публикуются.
-- Пока перевода нет, английская страница показывает русский текст с пометкой и скрыта от поисковиков.
+## How it works
 
-## Настройки
+The notes live in my [Obsidian](https://obsidian.md) vault, and the blog grows out of them:
 
-- `journeys.config.json`: адрес, цвет и значок каждого маршрута. Цвета: red, orange, yellow, green, cyan, blue, purple, magenta, bone. Значки: trail, roots, spiral, mountains, planet, record, bolt, wheel (рисунки в `src/components/RouteIcon.astro`). Новый маршрут подхватится и без записи: адрес получится транслитом, значок trail.
-- `astro.config.mjs`: адрес сайта. Для своего домена поменяй `site` и поставь `base: '/'`.
-- `src/lib/i18n.ts`: название, подзаголовок и все подписи на двух языках.
+1. A script reads the vault and generates the Russian pages, the routes with their progress, and the covers.
+2. New and changed texts are translated. Each translation remembers which version of the original it was made from, so outdated ones are easy to spot.
+3. Another script checks the translations against the originals.
+4. A push to `main` builds the site and publishes it to GitHub Pages.
+
+It's a static site built with [Astro](https://astro.build), with the [Flexoki](https://stephango.com/flexoki) palette and the [Jost](https://indestructibletype.com/Jost.html) typeface.
+
+## Running it locally
+
+You need Node.js 22.12 or newer.
+
+```
+npm install
+npm run dev
+```
+
+Then open http://localhost:4321/guest-listener/.
+
+The site builds from the content in this repository, so you don't need the vault. `npm run sync` does need it, and it expects my note structure, so treat it as an example rather than a ready-made tool.
+
+## Credits
+
+Album covers belong to their artists and labels and are shown here to identify the albums.
