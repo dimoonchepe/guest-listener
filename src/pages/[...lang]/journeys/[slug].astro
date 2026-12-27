@@ -1,0 +1,73 @@
+---
+import Base from '../../../layouts/Base.astro';
+import RouteIcon from '../../../components/RouteIcon.astro';
+import StopCard from '../../../components/StopCard.astro';
+import { excerpt, getAlbums, getJourneys, render, type Journey } from '../../../lib/data';
+import { date, LANGS, ui, type Lang } from '../../../lib/i18n';
+export async function getStaticPaths() {
+	return (await Promise.all(LANGS.map(async (lang) => (await getJourneys(lang)).map((journey) => ({ params: { lang: lang === 'ru' ? 'ru' : undefined, slug: journey.slug }, props: { lang, journey } }))))).flat();
+}
+const { lang, journey: j } = Astro.props as { lang: Lang; journey: Journey };
+const t = ui[lang];
+const albums = new Map((await getAlbums(lang)).map((a) => [a.slug, a]));
+const quote = (slug: string) => { const a = albums.get(slug); return a && { quote: excerpt(a.text.review ?? '', 170), quoteLang: a.textLang }; };
+const intro = j.intro.startsWith(`${j.goal}.`) ? j.intro.slice(j.goal.length + 1).trim() : j.intro;
+const stage = new Map(j.stages.map((s) => [s.from, s]));
+const heard = j.steps.filter((s) => s.done), ahead = j.steps.filter((s) => !s.done);
+---
+<Base lang={lang} path={`journeys/${j.slug}/`} title={j.title} description={j.goal} pending={j.textLang !== lang}>
+	<div class="page" data-color={j.color}>
+		<header>
+			<RouteIcon icon={j.icon} color={j.color} size={3.2} />
+			<div>
+				<h1>{j.title}</h1>
+				<p class="goal" lang={j.textLang}>{j.goal}</p>
+				<p class="meta"><strong>{t.progress(j.passed, j.total)}</strong>{j.status !== 'planned' && j.started && <span class="muted">{t.started} {date(j.started, lang)}</span>}{j.finished ? <span class="muted">{t.finished} {date(j.finished, lang)}</span> : <span class="muted">{t[j.status]}</span>}</p>
+			</div>
+		</header>
+		{intro && <div class="prose intro" lang={j.textLang} set:html={render(intro, lang)} />}
+		{j.outro && <section class="outro"><h2>{t.whole}</h2><div class="prose" lang={j.textLang} set:html={render(j.outro, lang)} /></section>}
+
+		{j.kind === 'route' ? (
+			<ol class="trail">
+				{j.steps.map((s, i) => (
+					<>
+						{stage.has(i) && <li class:list={['stage', { done: s.done || i <= j.next }]}><h2>{stage.get(i)!.title}</h2>{stage.get(i)!.text && <div class="small" set:html={render(stage.get(i)!.text, lang)} />}</li>}
+						<li class:list={['stop', { done: s.done, here: i === j.next }]}><StopCard stop={s} lang={lang} here={i === j.next} {...quote(s.slug)} /></li>
+						{j.branches.filter((b) => b.from === i).flatMap((b) => b.items).map((b) => <li class:list={['stop side', { done: s.done, went: b.done }]}><StopCard stop={b} lang={lang} branch size={76} {...quote(b.slug)} /></li>)}
+					</>
+				))}
+			</ol>
+		) : (
+			<>
+				<p class="muted wheel">{t.wheel}</p>
+				<h2>{t.visited}</h2>
+				<div class="heard">{heard.map((s) => <StopCard stop={s} lang={lang} {...quote(s.slug)} />)}</div>
+				{ahead.length > 0 && <><h2>{t.ahead}</h2><div class="grid">{ahead.map((s) => <StopCard stop={s} lang={lang} branch={false} size={112} />)}</div></>}
+			</>
+		)}
+	</div>
+</Base>
+<style>
+	header { display: flex; gap: 1.3rem; align-items: flex-start; padding: 1.5rem 0 0; }
+	h1 { font-size: clamp(2rem, 4.4vw, 3.3rem); font-weight: 600; line-height: .98; margin-top: -.06em; }
+	.goal { font-size: 1.25rem; margin-top: .7rem; } .meta { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; margin-top: .6rem; }
+	.intro, .outro { margin-top: 2rem; } .outro { background: var(--sheet); padding: 1.5rem 1.6rem 1.75rem; } .outro h2 { margin-bottom: .7rem; }
+	.prose :global(p) { margin: 0; } .prose :global(p + p) { margin-top: 1em; }
+	.trail { margin-top: 3rem; --x: 9px; }
+	.trail li { position: relative; padding: 0 0 2.2rem 3.2rem; }
+	.trail li::before { content: ''; position: absolute; left: calc(var(--x) - 3px); top: 0; bottom: 0; border-left: 6px dotted var(--track); }
+	.trail li.done::before { border-left: 6px solid var(--trail); }
+	.trail li:last-child::before { bottom: auto; height: 2.6rem; }
+	.stop:not(.side)::after { content: ''; position: absolute; left: calc(var(--x) - 10px); top: 1.4rem; width: 20px; height: 20px; border-radius: 50%; background: var(--paper); border: 4px solid var(--track); }
+	.stop.done:not(.side)::after { background: var(--paper); border-color: var(--trail); }
+	.stop.here:not(.side)::after { background: var(--trail); border-color: var(--trail); outline: 4px solid var(--paper); box-shadow: 0 0 0 7px var(--trail); }
+	.stage :global(p) { margin: .4rem 0 0; } .stage { padding-top: .6rem !important; }
+	.side { padding-left: 6.4rem !important; }
+	.side::after { content: ''; position: absolute; left: var(--x); top: -.4rem; width: 4.6rem; height: 2.8rem; border: solid var(--track); border-width: 0 0 4px 0; border-bottom-style: dotted; }
+	.side.went::after { border-bottom: 4px solid var(--trail); }
+	.wheel { margin: 1.5rem 0 2rem; }
+	.heard { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 27rem), 1fr)); gap: 2rem 2.5rem; margin: 1.3rem 0 3.5rem; }
+	.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1.5rem 2rem; margin-top: 1.3rem; }
+	@media (max-width: 34rem) { .trail li { padding-left: 2.3rem; } .side { padding-left: 3.9rem !important; } .side::after { width: 2.8rem; } header { gap: .9rem; } .outro { margin-inline: -1.25rem; padding-inline: 1.25rem; } }
+</style>

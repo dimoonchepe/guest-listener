@@ -1,0 +1,32 @@
+{
+  "name": "guest-listener",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "sync": "node scripts/sync.mjs",
+    "stamp": "node scripts/stamp.mjs",
+    "check": "node scripts/check.mjs",
+    "ship": "npm run check && npm run build && git add -A && git commit -m \"New listens\" && git push"
+  },
+  "dependencies": {
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
+    "@fontsource-variable/jost": "^6.0.0",
+    "astro": "^7.5.3",
+    "json5": "^2.2.3",
+    "marked": "^18.4.4",
+    "sharp": "^0.35.6",
+    "yaml": "^2.9.1"
+  },
+  "overrides": {
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.2"
+  }
+}

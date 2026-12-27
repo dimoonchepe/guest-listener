@@ -1,0 +1,168 @@
+{
+	"source": "50384ef48c",
+	"color": "red",
+	"icon": "roots",
+	"kind": "route",
+	"started": "2026-12-10",
+	"finished": "2026-12-14",
+	"title": "К корням блэк-метала",
+	"goal": "Откуда вырос Alcest: от норвежских корней к блэкгейзу",
+	"intro": "",
+	"stages": [
+		{
+			"from": 0,
+			"title": "Вход",
+			"text": ""
+		},
+		{
+			"from": 3,
+			"title": "Корни",
+			"text": ""
+		},
+		{
+			"from": 7,
+			"title": "К свету",
+			"text": ""
+		}
+	],
+	"outro": "11 из 11 (ветка Ulver пропущена). Первая половина на 👌 со скепсисом, перелом на Filosofem, дальше пять 👍 подряд. Открылось: блэк как инструмент состояния (транс, вневременье, длинные формы, сдержанная тоска). Не зашло: сырая «сюжетная» норвежская ветка и театральность. ",
+	"steps": [
+		{
+			"slug": "1995-ulver-bergtatt",
+			"artist": "Ulver",
+			"album": "Bergtatt",
+			"year": 1995,
+			"cover": "1995-ulver-bergtatt.jpg",
+			"score": "ok",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2010-ihsahn-after",
+			"artist": "Ihsahn",
+			"album": "After",
+			"year": 2010,
+			"cover": "2010-ihsahn-after.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "1994-emperor-in-the-nightside-eclipse",
+			"artist": "Emperor",
+			"album": "In the Nightside Eclipse",
+			"year": 1994,
+			"cover": "1994-emperor-in-the-nightside-eclipse.jpg",
+			"score": "ok",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "1988-bathory-blood-fire-death",
+			"artist": "Bathory",
+			"album": "Blood Fire Death",
+			"year": 1988,
+			"cover": "1988-bathory-blood-fire-death.jpg",
+			"score": "ok",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "1992-darkthrone-a-blaze-in-the-northern-sky",
+			"artist": "Darkthrone",
+			"album": "A Blaze in the Northern Sky",
+			"year": 1992,
+			"cover": "1992-darkthrone-a-blaze-in-the-northern-sky.jpg",
+			"score": "ok",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "1996-burzum-filosofem",
+			"artist": "Burzum",
+			"album": "Filosofem",
+			"year": 1996,
+			"cover": "1996-burzum-filosofem.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2000-weakling-dead-as-dreams",
+			"artist": "Weakling",
+			"album": "Dead as Dreams",
+			"year": 2000,
+			"cover": "2000-weakling-dead-as-dreams.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2007-wolves-in-the-throne-room-two-hunters",
+			"artist": "Wolves in the Throne Room",
+			"album": "Two Hunters",
+			"year": 2007,
+			"cover": "2007-wolves-in-the-throne-room-two-hunters.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2009-amesoeurs-amesoeurs",
+			"artist": "Amesoeurs",
+			"album": "Amesoeurs",
+			"year": 2009,
+			"cover": "2009-amesoeurs-amesoeurs.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2005-alcest-le-secret",
+			"artist": "Alcest",
+			"album": "Le Secret",
+			"year": 2005,
+			"cover": "2005-alcest-le-secret.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2007-alcest-souvenirs-dun-autre-monde",
+			"artist": "Alcest",
+			"album": "Souvenirs d'un autre monde",
+			"year": 2007,
+			"cover": "2007-alcest-souvenirs-dun-autre-monde.jpg",
+			"score": "ok",
+			"done": true,
+			"post": true
+		}
+	],
+	"branches": [
+		{
+			"from": 0,
+			"items": [
+				{
+					"slug": "1996-ulver-kveldssanger",
+					"artist": "Ulver",
+					"album": "Kveldssanger",
+					"year": 1996,
+					"cover": "1996-ulver-kveldssanger.jpg",
+					"score": "ok",
+					"done": true,
+					"post": true
+				},
+				{
+					"slug": "1997-ulver-nattens-madrigal",
+					"artist": "Ulver",
+					"album": "Nattens madrigal",
+					"year": 1997,
+					"cover": "1997-ulver-nattens-madrigal.jpg",
+					"score": null,
+					"done": false,
+					"post": false
+				}
+			]
+		}
+	]
+}

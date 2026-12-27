@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro';
+import { href } from '../lib/i18n';
+---
+<Base lang="en" title="Page not found">
+	<h1 style="font-size:3rem;padding:2rem 0 1rem">This path leads nowhere</h1>
+	<p>Try <a href={href('en')}>all albums</a> or <a href={href('en', 'journeys/')}>the routes</a>. <span lang="ru">Такой страницы нет: вот <a href={href('ru')}>все альбомы</a>.</span></p>
+</Base>

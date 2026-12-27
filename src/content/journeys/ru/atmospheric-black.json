@@ -1,0 +1,208 @@
+{
+	"source": "f19f5b9ad9",
+	"color": "green",
+	"icon": "mountains",
+	"kind": "route",
+	"started": "2026-12-19",
+	"finished": null,
+	"title": "Атмосферный блэк",
+	"goal": "Атмосферный блэк от Filosofem до 2026 года",
+	"intro": "Первый маршрут показал, что в блэке цепляет состояние, а не злоба: перелом случился на Filosofem. Второй подтвердил: работает ровный плотный звук, в котором можно раствориться, и не работают поза, истерика, мелодичный эпик и поп-гибриды. Здесь идём по хронологии по той ветви жанра, которая выросла из Filosofem, и смотрим, как она расходилась по миру.",
+	"stages": [
+		{
+			"from": 0,
+			"title": "90-е: первая линия после Filosofem",
+			"text": "Австрийский дуэт, параллельно с Burzum строивший блэк на клавишах и мифе. Ветка: Dol Guldur, где Summoning довели свой стиль (оказался повтором Minas Morgul, поэтому Stronghold из маршрута убран)."
+		},
+		{
+			"from": 1,
+			"title": "2000-е: жанр расходится по миру",
+			"text": "США (предтеча каскадной сцены), Украина, Румыния и снова Франция: атмосферное лицо Blut aus Nord, группы, которая уже зашла. Ветки: шотландская линия 2010-х; от The Mantle — следующий альбом Agalloch и Kveldssanger Ulver, одна из их акустических/неофолковых опор."
+		},
+		{
+			"from": 5,
+			"title": "2010-е: Каскадия и возвращение в Норвегию",
+			"text": "Американский одиночный проект и норвежцы, вернувшие атмосферный блэк на родину жанра."
+		},
+		{
+			"from": 7,
+			"title": "2020-е: космос и сейчас",
+			"text": "Совместный космический альбом 2020 года, один из самых высоко оценённых атмосферных альбомов 2026-го и 🏁 новый альбом Wolves in the Throne Room: круг от Two Hunters замыкается. Ветка: швейцарский одиночный проект (под вопросом из-за барьера с лоу-фаем)."
+		}
+	],
+	"outro": "",
+	"steps": [
+		{
+			"slug": "1995-summoning-minas-morgul",
+			"artist": "Summoning",
+			"album": "Minas Morgul",
+			"year": 1995,
+			"cover": "1995-summoning-minas-morgul.jpg",
+			"score": "ok",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2002-agalloch-the-mantle",
+			"artist": "Agalloch",
+			"album": "The Mantle",
+			"year": 2002,
+			"cover": "2002-agalloch-the-mantle.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2004-drudkh-autumn-aurora",
+			"artist": "Drudkh",
+			"album": "Autumn Aurora",
+			"year": 2004,
+			"cover": "2004-drudkh-autumn-aurora.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2006-negura-bunget-om",
+			"artist": "Negură Bunget",
+			"album": "Om",
+			"year": 2006,
+			"cover": "2006-negura-bunget-om.jpg",
+			"score": "ok",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2009-blut-aus-nord-memoria-vetusta-ii-dialogue-with-the-stars",
+			"artist": "Blut aus Nord",
+			"album": "Memoria Vetusta II: Dialogue with the Stars",
+			"year": 2009,
+			"cover": "2009-blut-aus-nord-memoria-vetusta-ii-dialogue-with-the-stars.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2012-panopticon-kentucky",
+			"artist": "Panopticon",
+			"album": "Kentucky",
+			"year": 2012,
+			"cover": "2012-panopticon-kentucky.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2012-vemod-venter-pa-stormene",
+			"artist": "Vemod",
+			"album": "Venter på stormene",
+			"year": 2012,
+			"cover": "2012-vemod-venter-pa-stormene.jpg",
+			"score": "ok",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2020-spectral-lore-and-mare-cognitum-wanderers-astrology-of-the-nine",
+			"artist": "Spectral Lore & Mare Cognitum",
+			"album": "Wanderers: Astrology of the Nine",
+			"year": 2020,
+			"cover": "2020-spectral-lore-and-mare-cognitum-wanderers-astrology-of-the-nine.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-miserere-luminis-sidera",
+			"artist": "Miserere Luminis",
+			"album": "Sidera",
+			"year": 2026,
+			"cover": "2026-miserere-luminis-sidera.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-wolves-in-the-throne-room-estuary",
+			"artist": "Wolves in the Throne Room",
+			"album": "Estuary",
+			"year": 2026,
+			"cover": "2026-wolves-in-the-throne-room-estuary.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		}
+	],
+	"branches": [
+		{
+			"from": 0,
+			"items": [
+				{
+					"slug": "1997-summoning-dol-guldur",
+					"artist": "Summoning",
+					"album": "Dol Guldur",
+					"year": 1997,
+					"cover": "1997-summoning-dol-guldur.jpg",
+					"score": "pass",
+					"done": true,
+					"post": true
+				}
+			]
+		},
+		{
+			"from": 1,
+			"items": [
+				{
+					"slug": "2006-agalloch-ashes-against-the-grain",
+					"artist": "Agalloch",
+					"album": "Ashes Against the Grain",
+					"year": 2006,
+					"cover": "2006-agalloch-ashes-against-the-grain.jpg",
+					"score": "like",
+					"done": true,
+					"post": true
+				},
+				{
+					"slug": "1996-ulver-kveldssanger",
+					"artist": "Ulver",
+					"album": "Kveldssanger",
+					"year": 1996,
+					"cover": "1996-ulver-kveldssanger.jpg",
+					"score": "ok",
+					"done": true,
+					"post": true
+				}
+			]
+		},
+		{
+			"from": 3,
+			"items": [
+				{
+					"slug": "2014-saor-aura",
+					"artist": "Saor",
+					"album": "Aura",
+					"year": 2014,
+					"cover": "2014-saor-aura.jpg",
+					"score": "like",
+					"done": true,
+					"post": true
+				}
+			]
+		},
+		{
+			"from": 7,
+			"items": [
+				{
+					"slug": "2020-paysage-dhiver-im-wald",
+					"artist": "Paysage d'Hiver",
+					"album": "Im Wald",
+					"year": 2020,
+					"cover": "2020-paysage-dhiver-im-wald.jpg",
+					"score": null,
+					"done": false,
+					"post": false
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,193 @@
+{
+	"source": "684afcb1e2",
+	"color": "orange",
+	"icon": "planet",
+	"kind": "route",
+	"started": "2026-12-14",
+	"finished": null,
+	"title": "Из пустыни в космос",
+	"goal": "Как рос стоунер: от пустыни начала 90-х до сегодняшнего дня",
+	"intro": "",
+	"stages": [
+		{
+			"from": 0,
+			"title": "Три корня начала 90-х",
+			"text": "Космический рок, пустынный джем и дум-тяжесть появляются почти одновременно, но в разных местах. Ветка: продолжение пустынной линии."
+		},
+		{
+			"from": 3,
+			"title": "Конец 90-х: развилка",
+			"text": "Жанр делится на драйв и фазз с одной стороны и на тяжёлый оккультный дум с другой."
+		},
+		{
+			"from": 5,
+			"title": "Крайняя точка медитации",
+			"text": "Стоунер, доведённый до предельной длительности и транса."
+		},
+		{
+			"from": 6,
+			"title": "Европа и джем",
+			"text": "Как жанр осел в Европе и ушёл в психоделические импровизации."
+		},
+		{
+			"from": 8,
+			"title": "2010-е: ретро и новые сцены",
+			"text": "Возврат к звуку 70-х, Восточная Европа и Скандинавия."
+		},
+		{
+			"from": 11,
+			"title": "Прог-стоунер и сейчас",
+			"text": "Сближение с прогом и 🏁 то, как стоунер звучит в 2020-х."
+		}
+	],
+	"outro": "",
+	"steps": [
+		{
+			"slug": "1991-monster-magnet-spine-of-god",
+			"artist": "Monster Magnet",
+			"album": "Spine of God",
+			"year": 1991,
+			"cover": "1991-monster-magnet-spine-of-god.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "1992-kyuss-blues-for-the-red-sun",
+			"artist": "Kyuss",
+			"album": "Blues for the Red Sun",
+			"year": 1992,
+			"cover": "1992-kyuss-blues-for-the-red-sun.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "1992-sleep-sleeps-holy-mountain",
+			"artist": "Sleep",
+			"album": "Sleep's Holy Mountain",
+			"year": 1992,
+			"cover": "1992-sleep-sleeps-holy-mountain.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "1996-fu-manchu-the-action-is-go",
+			"artist": "Fu Manchu",
+			"album": "The Action Is Go",
+			"year": 1996,
+			"cover": "1996-fu-manchu-the-action-is-go.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "1997-electric-wizard-come-my-fanatics",
+			"artist": "Electric Wizard",
+			"album": "Come My Fanatics...",
+			"year": 1997,
+			"cover": "1997-electric-wizard-come-my-fanatics.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2003-sleep-dopesmoker",
+			"artist": "Sleep",
+			"album": "Dopesmoker",
+			"year": 2003,
+			"cover": "2003-sleep-dopesmoker.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2006-colour-haze-tempel",
+			"artist": "Colour Haze",
+			"album": "Tempel",
+			"year": 2006,
+			"cover": "2006-colour-haze-tempel.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2007-earthless-rhythms-from-a-cosmic-sky",
+			"artist": "Earthless",
+			"album": "Rhythms from a Cosmic Sky",
+			"year": 2007,
+			"cover": "2007-earthless-rhythms-from-a-cosmic-sky.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2011-uncle-acid-and-the-deadbeats-blood-lust",
+			"artist": "Uncle Acid & The Deadbeats",
+			"album": "Blood Lust",
+			"year": 2011,
+			"cover": "2011-uncle-acid-and-the-deadbeats-blood-lust.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2012-stoned-jesus-seven-thunders-roar",
+			"artist": "Stoned Jesus",
+			"album": "Seven Thunders Roar",
+			"year": 2012,
+			"cover": "2012-stoned-jesus-seven-thunders-roar.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2014-monolord-empress-rising",
+			"artist": "Monolord",
+			"album": "Empress Rising",
+			"year": 2014,
+			"cover": "2014-monolord-empress-rising.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2017-elder-reflections-of-a-floating-world",
+			"artist": "Elder",
+			"album": "Reflections of a Floating World",
+			"year": 2017,
+			"cover": "2017-elder-reflections-of-a-floating-world.jpg",
+			"score": "like",
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2024-slomosa-tundra-rock",
+			"artist": "Slomosa",
+			"album": "Tundra Rock",
+			"year": 2024,
+			"cover": "2024-slomosa-tundra-rock.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		}
+	],
+	"branches": [
+		{
+			"from": 1,
+			"items": [
+				{
+					"slug": "1994-kyuss-welcome-to-sky-walley",
+					"artist": "Kyuss",
+					"album": "Welcome to Sky Walley",
+					"year": 1994,
+					"cover": "1994-kyuss-welcome-to-sky-walley.jpg",
+					"score": null,
+					"done": false,
+					"post": false
+				}
+			]
+		}
+	]
+}

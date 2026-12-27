@@ -1,0 +1,14 @@
+---
+import { Image } from 'astro:assets';
+import { coverOf } from '../lib/data';
+interface Props { file: string | null; alt?: string; size: number; eager?: boolean }
+const { file, alt = '', size, eager = false } = Astro.props;
+const src = coverOf(file);
+---
+{src
+	? <Image src={src} alt={alt} width={size} height={size} densities={[1, 2]} fit="cover" quality={78} loading={eager ? 'eager' : 'lazy'} class="cover" />
+	: <span class="cover blank" role={alt ? 'img' : undefined} aria-label={alt || undefined}></span>}
+<style>
+	.cover { width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--line); }
+	.blank { display: block; }
+</style>

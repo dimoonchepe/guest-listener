@@ -1,0 +1,55 @@
+---
+import '@fontsource-variable/jost/wght.css';
+import '@fontsource-variable/jost/wght-italic.css';
+import '../styles/global.css';
+import { href, ui, type Lang } from '../lib/i18n';
+interface Props { lang: Lang; path?: string; title?: string; description?: string; image?: string; pending?: boolean; type?: string }
+const { lang, path = '', title, description, image, pending = false, type = 'website' } = Astro.props;
+const t = ui[lang], other: Lang = lang === 'en' ? 'ru' : 'en';
+const full = title ? `${title} | ${t.site}` : t.site;
+const abs = (p: string) => new URL(p, Astro.site).href;
+const nav = [['', t.albums], ['journeys/', t.journeys], ['about/', t.about]];
+const current = path.startsWith('albums/') ? '' : path.startsWith('journeys/') ? 'journeys/' : path;
+---
+<!doctype html>
+<html lang={lang}>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="theme-color" content="#1c1b1a" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>{full}</title>
+		<meta name="description" content={description ?? t.description} />
+		<link rel="icon" type="image/svg+xml" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/favicon.svg`} />
+		{pending
+			? <><meta name="robots" content="noindex, follow" /><link rel="canonical" href={abs(href('ru', path))} /></>
+			: <><link rel="canonical" href={abs(href(lang, path))} /><link rel="alternate" hreflang="en" href={abs(href('en', path))} /><link rel="alternate" hreflang="ru" href={abs(href('ru', path))} /></>}
+		<link rel="alternate" type="application/rss+xml" title={t.site} href={href(lang, 'rss.xml')} />
+		<meta property="og:title" content={title ?? t.site} /><meta property="og:description" content={description ?? t.description} />
+		<meta property="og:type" content={type} /><meta property="og:url" content={abs(href(lang, path))} />
+		{image && <meta property="og:image" content={abs(image)} />}
+		<slot name="head" />
+	</head>
+	<body>
+		<a class="skip" href="#main">{t.skip}</a>
+		<header class="wrap">
+			<a class="name plainlink" href={href(lang)}>{t.site}</a>
+			<nav>
+				{nav.map(([p, label]) => <a href={href(lang, p)} aria-current={current === p ? 'page' : undefined}>{label}</a>)}
+				<a class="lang" href={href(other, path)} lang={other} hreflang={other}>{t.other}</a>
+			</nav>
+		</header>
+		<main id="main" class="wrap"><slot /></main>
+		<footer class="wrap muted"><a href={href(lang, 'rss.xml')}>RSS</a></footer>
+	</body>
+</html>
+<style>
+	header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .4rem 2rem; padding: 1.4rem 0 1.2rem; }
+	.name { font: 600 1.45rem/1 var(--font); }
+	nav { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; }
+	nav a { color: var(--ink); text-decoration: none; padding: .25rem 0; border-bottom: 3px solid transparent; }
+	nav a:hover { border-color: var(--track); } nav a[aria-current] { border-color: var(--ink); }
+	nav .lang { color: var(--link); }
+	@media (max-width: 34rem) { nav { gap: .3rem 1.05rem; font-size: 1.0625rem; } }
+	main { padding-bottom: 5rem; }
+	footer { border-top: 1px solid var(--line); padding: 1.25rem 0 2.5rem; }
+</style>

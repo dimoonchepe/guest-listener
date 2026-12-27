@@ -1,0 +1,30 @@
+---
+import Base from '../../layouts/Base.astro';
+import { EMOJI, href, langPaths, ui, type Lang } from '../../lib/i18n';
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props as { lang: Lang };
+const t = ui[lang];
+---
+<Base lang={lang} path="about/" title={t.about}>
+	<h1>{t.about}</h1>
+	<div class="prose">
+		{lang === 'ru' ? <>
+			<p>Меня зовут Дмитрий. На альбомах бывают приглашённые музыканты, а я приглашённый слушатель: прихожу в мир, который кто-то создал, и осматриваюсь. Слушаю альбомы целиком и записываю короткие впечатления. Это не рецензии: я не раздаю баллы за вклад в историю, а отмечаю, что услышал и захочется ли вернуться.</p>
+			<p>Чтобы не выбирать каждый раз наугад, я хожу <a href={href(lang, 'journeys/')}>маршрутами</a>: вглубь жанра, по чьему-нибудь списку лучшего за год или по собственным залежам.</p>
+			<h2>Кто что здесь пишет</h2>
+			<p>Отзывы мои, и пишу я их по-русски. Claude помогает их оформить, переводит на английский и собирает справку об альбоме со ссылками. Справка всегда стоит отдельно от отзыва.</p>
+			<h2>Что значат оценки</h2>
+		</> : <>
+			<p>My name is Dmitry. Albums have guest musicians; I'm the guest who listens. I step into a world someone has made and look around. I listen to albums whole and write down short impressions. These aren't reviews in the strict sense: I don't score anyone's place in history, I note what I heard and whether I'll want to come back.</p>
+			<p>So as not to pick at random every time, I follow <a href={href(lang, 'journeys/')}>routes</a>: deep into a genre, along someone's best-of-the-year list, or through my own backlog.</p>
+			<h2>Who writes what here</h2>
+			<p>The impressions are mine, and I write them in Russian. Claude helps me tidy them up, translates them into English and compiles the background notes with links. The background always stands apart from my own text.</p>
+			<h2>What the ratings mean</h2>
+		</>}
+		<ul class="scores">{(Object.keys(EMOJI) as (keyof typeof EMOJI)[]).map((k) => <li>{EMOJI[k]} {t.score[k]}</li>)}<li>💿 {t.owned}</li></ul>
+	</div>
+</Base>
+<style>
+	h1 { font-size: clamp(2.3rem, 5vw, 3.75rem); font-weight: 600; padding: 1.5rem 0 1.5rem; } .prose h2 { margin-top: 1.5em; }
+	.scores { list-style: none !important; padding: 0 !important; font-family: var(--font); }
+</style>

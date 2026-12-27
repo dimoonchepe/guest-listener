@@ -1,0 +1,96 @@
+---
+import Base from '../../layouts/Base.astro';
+import RouteIcon from '../../components/RouteIcon.astro';
+import Cover from '../../components/Cover.astro';
+import TrailStrip from '../../components/TrailStrip.astro';
+import { excerpt, getAlbums, getJourneys } from '../../lib/data';
+import { date, EMOJI, href, langPaths, ui, type Lang } from '../../lib/i18n';
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props as { lang: Lang };
+const t = ui[lang];
+const [albums, journeys] = await Promise.all([getAlbums(lang), getJourneys(lang)]);
+const bySlug = new Map(journeys.map((j) => [j.slug, j]));
+const days = Object.entries(Object.groupBy(albums, (a) => a.date.toISOString().slice(0, 10)));
+const active = journeys.filter((j) => j.status === 'active');
+const used = journeys.filter((j) => albums.some((a) => a.journeys.includes(j.slug)));
+---
+<Base lang={lang}>
+	<h1>{t.tagline}</h1>
+	<section aria-labelledby="now">
+		<h2 id="now">{t.nowOn}</h2>
+		<ul class="strips">{active.map((j) => <TrailStrip journey={j} lang={lang} />)}</ul>
+	</section>
+	<section aria-labelledby="diary">
+		<div class="bar">
+			<h2 id="diary">{t.diary}</h2>
+			<p class="muted" id="count" aria-live="polite">{t.showing(albums.length)}</p>
+		</div>
+		<div class="filters" role="group" aria-label={t.journeys} hidden>
+			<button type="button" data-filter="" aria-pressed="true">{t.all}</button>
+			{used.map((j) => <button type="button" data-filter={j.slug} aria-pressed="false"><RouteIcon icon={j.icon} color={j.color} size={1.15} /> {j.title}</button>)}
+		</div>
+		{days.map(([day, items]) => (
+			<div class="day">
+				<h3 class="when"><time datetime={day}>{date(day, lang, false)}</time></h3>
+				<div>
+					{items!.map((a) => (
+						<article data-journeys={a.journeys.join(' ')}>
+							<a class="art" href={href(lang, `albums/${a.slug}/`)} tabindex="-1" aria-hidden="true"><Cover file={a.cover} size={176} /></a>
+							<div>
+								<h4><a class="plainlink" href={href(lang, `albums/${a.slug}/`)}>{a.album}</a></h4>
+								<p class="by">{a.artist}<span class="muted">, {a.year}</span></p>
+								<p class="excerpt" lang={a.textLang}>{excerpt(a.text.review ?? '')}</p>
+								<p class="foot">
+									{a.score && <span>{EMOJI[a.score]} {t.score[a.score]}</span>}
+									{a.journeys.map((s) => bySlug.get(s)).filter((j) => !!j).map((j) => <a class="plainlink muted" href={href(lang, `journeys/${j.slug}/`)}><RouteIcon icon={j.icon} color={j.color} size={1.05} /> {j.title}</a>)}
+									{a.textLang !== lang && <span class="muted">{t.pendingShort}</span>}
+								</p>
+							</div>
+						</article>
+					))}
+				</div>
+			</div>
+		))}
+	</section>
+</Base>
+<script>
+	const box = document.querySelector<HTMLElement>('.filters')!, count = document.querySelector('#count')!;
+	const buttons = [...box.querySelectorAll('button')], posts = [...document.querySelectorAll<HTMLElement>('article')];
+	const ru = document.documentElement.lang === 'ru', rules = new Intl.PluralRules(ru ? 'ru' : 'en');
+	const words: Record<string, string> = ru ? { one: 'альбом', few: 'альбома', many: 'альбомов' } : { one: 'album', other: 'albums' };
+	const apply = (f: string) => {
+		if (!buttons.some((b) => b.dataset.filter === f)) f = '';
+		let n = 0;
+		for (const p of posts) { p.hidden = !!f && !p.dataset.journeys!.split(' ').includes(f); if (!p.hidden) n++; }
+		for (const d of document.querySelectorAll<HTMLElement>('.day')) d.hidden = !d.querySelector('article:not([hidden])');
+		for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.filter === f));
+		count.textContent = `${n} ${words[rules.select(n)]}`;
+	};
+	box.hidden = false;
+	box.addEventListener('click', (e) => {
+		const b = (e.target as Element).closest('button');
+		if (!b) return;
+		history.replaceState(null, '', b.dataset.filter ? `#${b.dataset.filter}` : location.pathname);
+		apply(b.dataset.filter!);
+	});
+	if (location.hash) apply(location.hash.slice(1));
+</script>
+<style>
+	h1 { font-size: clamp(2rem, 4.6vw, 3.4rem); font-weight: 600; max-width: 21em; padding: clamp(1.5rem, 5vw, 3.5rem) 0 clamp(2.2rem, 5vw, 3.6rem); }
+	.strips { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 0 3.5rem; margin-top: 1.1rem; }
+	section + section { margin-top: 4rem; }
+	.bar { display: flex; align-items: baseline; gap: 1rem; }
+	.filters { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.1rem 0 .5rem; } .filters[hidden] { display: none; }
+	button { font: 500 1rem/1.2 var(--font); color: var(--ink); background: none; border: 1px solid var(--track); border-radius: 3px; padding: .5rem .75rem; cursor: pointer; display: inline-flex; gap: .45rem; align-items: center; }
+	button:hover { background: var(--sheet); } button[aria-pressed='true'] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+	.day { display: grid; grid-template-columns: 9rem 1fr; gap: 0 1.5rem; border-top: 1px solid var(--line); padding: 1.6rem 0; margin-top: 1rem; } .day + .day { margin-top: 0; } .day[hidden] { display: none; }
+	.when { font: 500 1.125rem/1.3 var(--font); position: sticky; top: 1rem; align-self: start; }
+	article { display: grid; grid-template-columns: 176px 1fr; gap: 1.5rem; align-items: start; } article[hidden] { display: none; }
+	article:not([hidden]) ~ article { margin-top: 2.2rem; }
+	h4 { font: 600 1.75rem/1.05 var(--font); margin: 0 0 .2rem; text-wrap: balance; } .by { font-size: 1.1rem; }
+	.excerpt { font: 400 1.0625rem/1.55 var(--font); margin: .6rem 0 .7rem; max-width: 36em; }
+	.foot { display: flex; flex-wrap: wrap; gap: .2rem 1.3rem; } .foot a { display: inline-flex; gap: .4rem; align-items: center; }
+	#count { white-space: nowrap; }
+	@media (max-width: 48rem) { .day { grid-template-columns: 1fr; gap: 1rem; } .when { position: static; } }
+	@media (max-width: 34rem) { article { grid-template-columns: 96px 1fr; gap: 1rem; } h4 { font-size: 1.4rem; } .excerpt { font-size: 1rem; } }
+</style>

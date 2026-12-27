@@ -1,0 +1,30 @@
+---
+import Cover from './Cover.astro';
+import { EMOJI, href, ui, type Lang } from '../lib/i18n';
+import type { Stop } from '../lib/data';
+interface Props { stop: Stop; lang: Lang; here?: boolean; branch?: boolean; quote?: string; quoteLang?: Lang; size?: number }
+const { stop: s, lang, here = false, branch = false, quote, quoteLang, size = 112 } = Astro.props;
+const t = ui[lang];
+---
+<div class:list={['card', { ahead: !s.done, branch }]}>
+	{s.post
+		? <a class="art" href={href(lang, `albums/${s.slug}/`)} tabindex="-1" aria-hidden="true"><Cover file={s.cover} size={size} /></a>
+		: <div class="art"><Cover file={s.cover} size={size} /></div>}
+	<div class="text">
+		{here && <p class="here">{t.here}</p>}
+		{branch && <p class="muted tag">{t.branch}</p>}
+		<h3>{s.post ? <a class="plainlink" href={href(lang, `albums/${s.slug}/`)}>{s.album}</a> : s.album}</h3>
+		<p>{s.artist}{s.year && <span class="muted">, {s.year}</span>}{s.done && s.score && <span class="score" title={t.score[s.score]}> {EMOJI[s.score]}</span>}</p>
+		{quote && <p class="quote" lang={quoteLang}>{quote}</p>}
+	</div>
+</div>
+<style>
+	.card { display: flex; gap: 1.1rem; align-items: flex-start; }
+	.art { width: 112px; flex: none; } .branch .art { width: 76px; }
+	.text { min-width: 0; padding-top: .1rem; }
+	h3 { font-size: 1.4rem; margin-bottom: .15rem; } .branch h3 { font-size: 1.15rem; }
+	.ahead .art { opacity: .55; filter: saturate(.35); } .ahead h3 { font-weight: 550; }
+	.here { font-weight: 700; color: var(--ink); } .tag { font-size: .95rem; }
+	.quote { font: 400 1rem/1.5 var(--font); margin-top: .45rem; max-width: 34em; }
+	@media (max-width: 34rem) { .art { width: 84px; } .branch .art { width: 60px; } .card { gap: .85rem; } }
+</style>

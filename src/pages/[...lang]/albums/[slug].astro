@@ -1,0 +1,103 @@
+---
+import { getImage } from 'astro:assets';
+import Base from '../../../layouts/Base.astro';
+import RouteIcon from '../../../components/RouteIcon.astro';
+import Cover from '../../../components/Cover.astro';
+import { coverOf, excerpt, getAlbums, getJourneys, render, type Album } from '../../../lib/data';
+import { country, date, EMOJI, host, href, LANGS, ui, type Lang } from '../../../lib/i18n';
+export async function getStaticPaths() {
+	return (await Promise.all(LANGS.map(async (lang) => (await getAlbums(lang)).map((album) => ({ params: { lang: lang === 'ru' ? 'ru' : undefined, slug: album.slug }, props: { lang, album } }))))).flat();
+}
+const { lang, album: a } = Astro.props as { lang: Lang; album: Album };
+const t = ui[lang];
+const journeys = (await getJourneys(lang)).filter((j) => a.journeys.includes(j.slug)).map((j) => {
+	// порядок тропы: шаг, затем его ветки
+	const path = j.steps.flatMap((s, i) => [s, ...j.branches.filter((b) => b.from === i).flatMap((b) => b.items)]);
+	const i = path.findIndex((s) => s.slug === a.slug);
+	return { ...j, prev: path[i - 1], after: path[i + 1] };
+});
+const src = coverOf(a.cover);
+const og = src && (await getImage({ src, width: 800, format: 'jpeg' })).src;
+const notes = (['context', 'press', 'takeaway', 'sources'] as const).filter((k) => a.text[k]);
+const place = country(a.country, lang);
+---
+<Base lang={lang} path={`albums/${a.slug}/`} title={`${a.artist} - ${a.album}${a.year ? ` (${a.year})` : ''}`} description={excerpt(a.text.review ?? '', 160)} image={og} pending={a.textLang !== lang} type="article">
+	<article>
+		<div class="art"><Cover file={a.cover} size={400} alt="" eager /></div>
+		<div class="body">
+			<h1>{a.album}</h1>
+			<p class="by">{a.artist}<span class="muted">, {a.year}</span></p>
+			<ul class="facts">
+				{a.score && <li>{EMOJI[a.score]} {t.score[a.score]}</li>}
+				{a.owned && <li>💿 {t.owned}</li>}
+				{place && <li>{place}</li>}
+				<li class="muted">{t.listened} <time datetime={a.date.toISOString().slice(0, 10)}>{date(a.date, lang)}</time></li>
+			</ul>
+			{a.textLang !== lang && <p class="pending">{t.pending}</p>}
+			<div class="prose" lang={a.textLang} set:html={render(a.text.review ?? '', lang)} />
+			{a.url && <p class="listen"><a href={a.url} rel="noopener">{t.listen(host(a.url))}</a></p>}
+			{notes.length > 0 && (
+				<section class="notes" aria-labelledby="notes">
+					<div class="title">
+						<h2 id="notes">{t.notes}</h2>
+						<span class="hint">
+							<button type="button" aria-label={t.notesWho} aria-describedby="by"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5" /><path d="M10 9v5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" /><circle cx="10" cy="6.1" r="1.1" fill="currentColor" /></svg></button>
+							<span role="tooltip" id="by">{t.notesBy}</span>
+						</span>
+					</div>
+					{notes.map((k) => <><h3>{t[k]}</h3><div class="small prose2" lang={a.textLang} set:html={render(a.text[k]!, lang)} /></>)}
+				</section>
+			)}
+		</div>
+	</article>
+	{journeys.map((j) => (
+		<nav class="trail" data-color={j.color} aria-label={j.title}>
+			<h2><a class="plainlink" href={href(lang, `journeys/${j.slug}/`)}><RouteIcon icon={j.icon} color={j.color} /> {j.title}</a> <span class="muted">{t.progress(j.passed, j.total)}</span></h2>
+			<div class="ends">
+				{([['prev', j.prev, t.prev], ['after', j.after, t.nextStop]] as const).map(([k, s, label]) => s && (j.kind === 'route' || s.post) && (
+					<div class={k}>
+						{s.post
+							? <a class="thumb" href={href(lang, `albums/${s.slug}/`)} tabindex="-1" aria-hidden="true"><Cover file={s.cover} size={72} /></a>
+							: <div class="thumb"><Cover file={s.cover} size={72} /></div>}
+						<p><span class="muted">{label}</span><br />{s.post ? <a href={href(lang, `albums/${s.slug}/`)}>{s.artist}, {s.album}</a> : <>{s.artist}, {s.album}</>}</p>
+					</div>
+				))}
+			</div>
+		</nav>
+	))}
+</Base>
+<script>
+	// наведение и фокус работают на CSS; здесь касание и Escape
+	for (const hint of document.querySelectorAll<HTMLElement>('.hint')) {
+		hint.querySelector('button')!.addEventListener('click', () => { hint.classList.remove('shut'); hint.classList.toggle('open'); });
+		hint.addEventListener('pointerleave', () => hint.classList.remove('open', 'shut'));
+		document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { hint.classList.remove('open'); hint.classList.add('shut'); } });
+		hint.addEventListener('focusout', () => hint.classList.remove('open', 'shut'));
+		document.addEventListener('click', (e) => { if (!hint.contains(e.target as Node)) hint.classList.remove('open'); });
+	}
+</script>
+<style>
+	article { display: grid; grid-template-columns: minmax(0, 25rem) minmax(0, 1fr); gap: 3rem; padding-top: 1.5rem; }
+	.art { position: sticky; top: 1.5rem; align-self: start; }
+	h1 { font-size: clamp(2.1rem, 4.4vw, 3.3rem); font-weight: 600; line-height: .98; margin-top: -.08em; }
+	.by { font-size: 1.4rem; margin-top: .5rem; }
+	.facts { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; margin: 1rem 0 1.8rem; }
+	.body > .prose { font-size: 1.25rem; }
+	.pending { background: var(--sheet); border-left: 4px solid var(--track); padding: .6rem .9rem; margin-bottom: 1.4rem; }
+	.listen { margin-top: 1.5rem; font-weight: 600; }
+	.notes { margin-top: 3rem; padding: 1.5rem 1.6rem 1.75rem; background: var(--sheet); }
+	.notes h2 { font-size: 1.5rem; } .title { display: flex; align-items: center; gap: .3rem; position: relative; }
+	.hint button { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; padding: 0; border: 0; background: none; color: var(--muted); cursor: help; } .hint button:hover { color: var(--ink); }
+	.hint [role='tooltip'] { position: absolute; left: 0; top: calc(100% + .3rem); z-index: 2; width: min(100%, 24rem); padding: .7rem .9rem; background: var(--deep); border: 1px solid var(--track); border-radius: 4px; font-size: 1rem; line-height: 1.45; visibility: hidden; }
+	.hint:hover [role='tooltip'], .hint:focus-within [role='tooltip'], .hint.open [role='tooltip'] { visibility: visible; } .hint.shut [role='tooltip'] { visibility: hidden !important; }
+	.notes h3 { font-size: 1.2rem; margin: 1.4rem 0 .35rem; }
+	.prose2 :global(> * + *) { margin-top: .75em; } .prose2 :global(ul) { list-style: disc; padding-left: 1.2em; }
+	.prose :global(> * + *) { margin-top: 1em; } .prose2 :global(p), .prose :global(p) { margin-bottom: 0; }
+	.trail { margin-top: 3.5rem; padding-top: 1.4rem; border-top: 5px solid var(--trail); }
+	.trail h2 { font-size: 1.5rem; } .trail h2 a { display: inline-flex; gap: .5rem; align-items: center; } .trail h2 span { font: 400 1.0625rem var(--font); margin-left: .5rem; }
+	.ends { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 1.1rem; }
+	.ends > div { display: flex; gap: .9rem; align-items: center; } .after { grid-column: 2; flex-direction: row-reverse; text-align: right; }
+	.thumb { width: 72px; flex: none; }
+	@media (max-width: 52rem) { article { grid-template-columns: 1fr; gap: 1.5rem; } .art { position: static; max-width: 25rem; } .body > .prose { font-size: 1.15rem; } }
+	@media (max-width: 34rem) { .notes { margin-inline: -1.25rem; padding-inline: 1.25rem; } .ends { grid-template-columns: 1fr; } .after { grid-column: 1; flex-direction: row; text-align: left; } }
+</style>

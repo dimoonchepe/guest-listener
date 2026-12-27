@@ -1,0 +1,426 @@
+{
+	"source": "0eb0e722db",
+	"color": "yellow",
+	"icon": "wheel",
+	"kind": "wheel",
+	"started": "2026-12-20",
+	"finished": null,
+	"title": "Потерянные находки 2026",
+	"goal": "Подобрать потерянные находки 2026 года, до которых не дошли руки",
+	"intro": "",
+	"stages": [],
+	"outro": "",
+	"steps": [
+		{
+			"slug": "2026-richard-barbieri-hauntings",
+			"artist": "Richard Barbieri",
+			"album": "Hauntings",
+			"year": 2026,
+			"cover": "2026-richard-barbieri-hauntings.jpg",
+			"score": "ok",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2026-kolm-yugen",
+			"artist": "Kolm",
+			"album": "Yūgen",
+			"year": 2026,
+			"cover": "2026-kolm-yugen.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2026-ozric-tentacles-harmonic-mind",
+			"artist": "Ozric Tentacles",
+			"album": "Harmonic Mind",
+			"year": 2026,
+			"cover": "2026-ozric-tentacles-harmonic-mind.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2026-pure-reason-revolution-terrifying-angels",
+			"artist": "Pure Reason Revolution",
+			"album": "Terrifying Angels",
+			"year": 2026,
+			"cover": "2026-pure-reason-revolution-terrifying-angels.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2026-the-fierce-and-the-dead-regional-theatre",
+			"artist": "The Fierce & the Dead",
+			"album": "Regional Theatre",
+			"year": 2026,
+			"cover": "2026-the-fierce-and-the-dead-regional-theatre.jpg",
+			"score": "ok",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2026-yes-aurora",
+			"artist": "Yes",
+			"album": "Aurora",
+			"year": 2026,
+			"cover": "2026-yes-aurora.jpg",
+			"score": "ok",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2026-blueneck-moonlighting",
+			"artist": "Blueneck",
+			"album": "Moonlighting",
+			"year": 2026,
+			"cover": "2026-blueneck-moonlighting.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2026-major-parkinson-valesa-chaprer-ii-viva-the-apocalypse",
+			"artist": "Major Parkinson",
+			"album": "Valesa – Chapter II: Viva the Apocalypse!",
+			"year": 2026,
+			"cover": "2026-major-parkinson-valesa-chaprer-ii-viva-the-apocalypse.jpg",
+			"score": "ok",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2026-regolith-the-moon-underwater",
+			"artist": "Regolith",
+			"album": "The Moon Underwater",
+			"year": 2026,
+			"cover": "2026-regolith-the-moon-underwater.jpg",
+			"score": "ok",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2026-void-of-light-asymmetries",
+			"artist": "Void of Light",
+			"album": "Asymmetries",
+			"year": 2026,
+			"cover": "2026-void-of-light-asymmetries.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2025-marina-princess-of-power",
+			"artist": "MARINA",
+			"album": "PRINCESS OF POWER",
+			"year": 2025,
+			"cover": "2025-marina-princess-of-power.jpg",
+			"score": "like",
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-advent-horizon-falling-together",
+			"artist": "Advent Horizon",
+			"album": "Falling Together",
+			"year": 2026,
+			"cover": "2026-advent-horizon-falling-together.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-all-them-witches-house-of-mirrors",
+			"artist": "All Them Witches",
+			"album": "House Of Mirrors",
+			"year": 2026,
+			"cover": "2026-all-them-witches-house-of-mirrors.jpg",
+			"score": "like",
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-android-superstation-continuum",
+			"artist": "Android Superstation",
+			"album": "Continuum",
+			"year": 2026,
+			"cover": "2026-android-superstation-continuum.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-artificial-silence-hollow-drift",
+			"artist": "Artificial Silence",
+			"album": "Hollow Drift",
+			"year": 2026,
+			"cover": "2026-artificial-silence-hollow-drift.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-bear-ghost-tiny-hitman",
+			"artist": "Bear Ghost",
+			"album": "Tiny Hitman",
+			"year": 2026,
+			"cover": "2026-bear-ghost-tiny-hitman.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-big-big-train-woodcut",
+			"artist": "Big Big Train",
+			"album": "Woodcut",
+			"year": 2026,
+			"cover": "2026-big-big-train-woodcut.jpg",
+			"score": "like",
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-blarf-film-scores-for-films-that-dont-exist",
+			"artist": "BLARF",
+			"album": "Film Scores for Films That Don’t Exist",
+			"year": 2026,
+			"cover": "2026-blarf-film-scores-for-films-that-dont-exist.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-brass-camel-brass-camel",
+			"artist": "Brass Camel",
+			"album": "Brass Camel",
+			"year": 2026,
+			"cover": "2026-brass-camel-brass-camel.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-devin-townsend-the-moth",
+			"artist": "Devin Townsend",
+			"album": "The Moth",
+			"year": 2026,
+			"cover": "2026-devin-townsend-the-moth.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-einar-solberg-vox-occulta",
+			"artist": "Einar Solberg",
+			"album": "Vox Occulta",
+			"year": 2026,
+			"cover": "2026-einar-solberg-vox-occulta.jpg",
+			"score": "ok",
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-electric-sun-defence-estuary",
+			"artist": "Electric Sun Defence",
+			"album": "Estuary",
+			"year": 2026,
+			"cover": "2026-electric-sun-defence-estuary.jpg",
+			"score": "ok",
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-ellende-zerfall",
+			"artist": "Ellende",
+			"album": "Zerfall",
+			"year": 2026,
+			"cover": "2026-ellende-zerfall.jpg",
+			"score": "ok",
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-flea-honora",
+			"artist": "Flea",
+			"album": "Honora",
+			"year": 2026,
+			"cover": "2026-flea-honora.jpg",
+			"score": "like",
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-karmanjakah-diamond-morning",
+			"artist": "Karmanjakah",
+			"album": "Diamond morning",
+			"year": 2026,
+			"cover": "2026-karmanjakah-diamond-morning.jpg",
+			"score": "like",
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-kim-gordon-play-me",
+			"artist": "Kim Gordon",
+			"album": "PLAY ME",
+			"year": 2026,
+			"cover": "2026-kim-gordon-play-me.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-legs-on-wheels-gobble",
+			"artist": "Legs On Wheels",
+			"album": "Gobble",
+			"year": 2026,
+			"cover": "2026-legs-on-wheels-gobble.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-long-distance-calling-the-phantom-void",
+			"artist": "Long Distance Calling",
+			"album": "The Phantom Void",
+			"year": 2026,
+			"cover": "2026-long-distance-calling-the-phantom-void.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-lucinda-williams-worlds-gone-wrong",
+			"artist": "Lucinda Williams",
+			"album": "World's Gone Wrong",
+			"year": 2026,
+			"cover": "2026-lucinda-williams-worlds-gone-wrong.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-motorpsycho-the-gaia-ii-space-corps",
+			"artist": "Motorpsycho",
+			"album": "The Gaia II Space Corps",
+			"year": 2026,
+			"cover": "2026-motorpsycho-the-gaia-ii-space-corps.jpg",
+			"score": "like",
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-myrath-wilderness-of-mirrors",
+			"artist": "Myrath",
+			"album": "Wilderness of Mirrors",
+			"year": 2026,
+			"cover": "2026-myrath-wilderness-of-mirrors.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-ok-goodnight-stop-go",
+			"artist": "Ok Goodnight",
+			"album": "stop/go",
+			"year": 2026,
+			"cover": "2026-ok-goodnight-stop-go.jpg",
+			"score": "pass",
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-papangu-celestial",
+			"artist": "Papangu",
+			"album": "Celestial",
+			"year": 2026,
+			"cover": "2026-papangu-celestial.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-phaeleh-the-fragile-hours",
+			"artist": "Phaeleh",
+			"album": "The Fragile Hours",
+			"year": 2026,
+			"cover": "2026-phaeleh-the-fragile-hours.jpg",
+			"score": "like",
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-poppy-empty-hands",
+			"artist": "Poppy",
+			"album": "Empty Hands",
+			"year": 2026,
+			"cover": "2026-poppy-empty-hands.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-slayr-half-blood-bloodluxe",
+			"artist": "slayr",
+			"album": "Half Blood (BloodLuxe)",
+			"year": 2026,
+			"cover": "2026-slayr-half-blood-bloodluxe.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-the-lemon-twigs-look-for-your-mind",
+			"artist": "The Lemon Twigs",
+			"album": "Look For Your Mind!",
+			"year": 2026,
+			"cover": "2026-the-lemon-twigs-look-for-your-mind.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-topiary-creatures-greenhouse-oubliette",
+			"artist": "Topiary Creatures",
+			"album": "Greenhouse Oubliette",
+			"year": 2026,
+			"cover": "2026-topiary-creatures-greenhouse-oubliette.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-underscores-u",
+			"artist": "underscores",
+			"album": "U",
+			"year": 2026,
+			"cover": "2026-underscores-u.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-urne-setting-fire-to-the-sky",
+			"artist": "URNE",
+			"album": "Setting Fire To The Sky",
+			"year": 2026,
+			"cover": "2026-urne-setting-fire-to-the-sky.jpg",
+			"score": "ok",
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-we-stood-like-kings-pinocchio",
+			"artist": "We Stood Like Kings",
+			"album": "Pinocchio",
+			"year": 2026,
+			"cover": "2026-we-stood-like-kings-pinocchio.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		}
+	],
+	"branches": []
+}

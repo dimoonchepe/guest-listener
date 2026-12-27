@@ -1,0 +1,9 @@
+{
+  "🧭 К корням блэк-метала": {"slug": "roots-of-black-metal", "color": "red", "icon": "roots"},
+  "🧭 Эволюция чистого блэка": {"slug": "evolution-of-black-metal", "color": "bone", "icon": "spiral"},
+  "🧭 Атмосферный блэк": {"slug": "atmospheric-black", "color": "green", "icon": "mountains"},
+  "🧭 Из пустыни в космос": {"slug": "desert-to-space", "color": "orange", "icon": "planet"},
+  "🧭 Лучшее 2026 по Deep Cuts": {"slug": "deep-cuts-2026", "color": "blue", "icon": "record"},
+  "🧭 Топ металла 2026 по ThatMetalBloke": {"slug": "thatmetalbloke-2026", "color": "purple", "icon": "bolt"},
+  "🧭 Потерянные находки 2026": {"slug": "lost-finds-2026", "color": "yellow", "icon": "wheel"}
+}

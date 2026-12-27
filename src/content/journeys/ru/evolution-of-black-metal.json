@@ -1,0 +1,213 @@
+{
+	"source": "8e7ba9238e",
+	"color": "bone",
+	"icon": "spiral",
+	"kind": "route",
+	"started": "2026-12-14",
+	"finished": "2026-12-19",
+	"title": "Эволюция чистого блэка",
+	"goal": "Как менялся чистый блэк-метал от истоков до 2026 года",
+	"intro": "Прошлый маршрут прошёл норвежские корни (Bathory, Darkthrone, Emperor, Burzum) и свернул к свету. Здесь идём строго по хронологии и смотрим, куда двигался сам жанр.",
+	"stages": [
+		{
+			"from": 0,
+			"title": "Откуда имя",
+			"text": "Альбом, давший жанру название, ещё до того, как жанр появился. Ветка: швейцарская сырость середины 80-х, без которой не было бы норвежцев."
+		},
+		{
+			"from": 1,
+			"title": "Норвежский канон, которого не хватило",
+			"text": "Альбом-легенда второй волны, пропущенный в прошлый раз, и затем выход канона за пределы Норвегии: Греция и Швеция, где жанр начал обрастать мелодией."
+		},
+		{
+			"from": 4,
+			"title": "Конец 90-х: зрелость или тупик",
+			"text": "Как звучит второе поколение норвежцев, когда легенда уже сложилась. Ветка: путь в чистую скорость и экстремальность."
+		},
+		{
+			"from": 5,
+			"title": "2000-е: блэк начинает думать",
+			"text": "Франция переизобретает жанр изнутри: индустриальная странность и диссонанс. Ветка: ортодоксальная линия, которая держалась за ритуал."
+		},
+		{
+			"from": 7,
+			"title": "2010-е: новые столицы",
+			"text": "Польша и Исландия как центры жанра в прошлом десятилетии."
+		},
+		{
+			"from": 9,
+			"title": "Сейчас",
+			"text": "Возрождение сырого звука в 2020-х, авангардная линия 2025 года и 🏁 один из самых обсуждаемых блэк-альбомов 2026-го."
+		}
+	],
+	"outro": "Маршрут завершён 2026-12-19: 15 альбомов за шесть дней, в коллекцию ушли Mayhem, Rotting Christ, Mgła и Yellow Eyes (плюс Watain «в коллекцию» по отзыву).\n\nЧто зашло: туманная медитативность (Mayhem, Mgła), странные звуки и индастриал (Blut aus Nord), серьёзный мощный звук без клоунады (Watain), атмосфера и фолк (Yellow Eyes). Что не зашло: поза и театральность (Venom, Immortal, Marduk), истерика и хаос (Misþyrming), мелодичный эпик и куплетная форма (Dissection), гибриды, уходящие от жанра в поп (Saidan). Архетип второй волны (Spectral Wound) после всего пути оказался нейтральным.\n\nГлавный вывод: в блэке меня цепляет не злоба и не канон, а состояние: ровный плотный звук, в котором можно раствориться. Эволюция жанра к 2020-м идёт в две стороны, обратно к сырому архетипу и вширь, в гибриды; первое оставляет равнодушным, второе работает, когда гибрид атмосферный (Yellow Eyes), и не работает, когда поп (Saidan). Логичное продолжение — маршрут по атмосферному блэку от Filosofem.",
+	"steps": [
+		{
+			"slug": "1982-venom-black-metal",
+			"artist": "Venom",
+			"album": "Black Metal",
+			"year": 1982,
+			"cover": "1982-venom-black-metal.jpg",
+			"score": "pass",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "1994-mayhem-de-mysteriis-dom-sathanas",
+			"artist": "Mayhem",
+			"album": "De Mysteriis Dom Sathanas",
+			"year": 1994,
+			"cover": "1994-mayhem-de-mysteriis-dom-sathanas.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "1994-rotting-christ-non-serviam",
+			"artist": "Rotting Christ",
+			"album": "Non Serviam",
+			"year": 1994,
+			"cover": "1994-rotting-christ-non-serviam.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "1995-dissection-storm-of-the-lights-bane",
+			"artist": "Dissection",
+			"album": "Storm of the Light's Bane",
+			"year": 1995,
+			"cover": "1995-dissection-storm-of-the-lights-bane.jpg",
+			"score": "ok",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "1999-immortal-at-the-heart-of-winter",
+			"artist": "Immortal",
+			"album": "At the Heart of Winter",
+			"year": 1999,
+			"cover": "1999-immortal-at-the-heart-of-winter.jpg",
+			"score": "ok",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2003-blut-aus-nord-the-work-which-transforms-god",
+			"artist": "Blut aus Nord",
+			"album": "The Work Which Transforms God",
+			"year": 2003,
+			"cover": "2003-blut-aus-nord-the-work-which-transforms-god.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2007-deathspell-omega-fas-ite-maledicti-in-ignem-aeternum",
+			"artist": "Deathspell Omega",
+			"album": "Fas - Ite, Maledicti, in Ignem Aeternum",
+			"year": 2007,
+			"cover": "2007-deathspell-omega-fas-ite-maledicti-in-ignem-aeternum.jpg",
+			"score": "ok",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2015-mgla-exercises-in-futility",
+			"artist": "Mgła",
+			"album": "Exercises in Futility",
+			"year": 2015,
+			"cover": "2015-mgla-exercises-in-futility.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2015-misthyrming-songvar-elds-og-oreidu",
+			"artist": "Misþyrming",
+			"album": "Söngvar elds og óreiðu",
+			"year": 2015,
+			"cover": "2015-misthyrming-songvar-elds-og-oreidu.jpg",
+			"score": "pass",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2021-spectral-wound-a-diabolic-thirst",
+			"artist": "Spectral Wound",
+			"album": "A Diabolic Thirst",
+			"year": 2021,
+			"cover": "2021-spectral-wound-a-diabolic-thirst.jpg",
+			"score": "ok",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2025-yellow-eyes-confusion-gate",
+			"artist": "Yellow Eyes",
+			"album": "Confusion Gate",
+			"year": 2025,
+			"cover": "2025-yellow-eyes-confusion-gate.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2026-saidan-fangdriller-scars-beneath-memorys-wrist",
+			"artist": "Saidan",
+			"album": "Fangdriller. Scars Beneath Memory's Wrist",
+			"year": 2026,
+			"cover": "2026-saidan-fangdriller-scars-beneath-memorys-wrist.jpg",
+			"score": "pass",
+			"done": true,
+			"post": true
+		}
+	],
+	"branches": [
+		{
+			"from": 0,
+			"items": [
+				{
+					"slug": "1984-celtic-frost-morbid-tales",
+					"artist": "Celtic Frost",
+					"album": "Morbid Tales",
+					"year": 1984,
+					"cover": "1984-celtic-frost-morbid-tales.jpg",
+					"score": "ok",
+					"done": true,
+					"post": true
+				}
+			]
+		},
+		{
+			"from": 4,
+			"items": [
+				{
+					"slug": "1999-marduk-panzer-division-marduk",
+					"artist": "Marduk",
+					"album": "Panzer Division Marduk",
+					"year": 1999,
+					"cover": "1999-marduk-panzer-division-marduk.jpg",
+					"score": "pass",
+					"done": true,
+					"post": true
+				}
+			]
+		},
+		{
+			"from": 6,
+			"items": [
+				{
+					"slug": "2007-watain-sworn-to-the-dark",
+					"artist": "Watain",
+					"album": "Sworn to the Dark",
+					"year": 2007,
+					"cover": "2007-watain-sworn-to-the-dark.jpg",
+					"score": "like",
+					"done": true,
+					"post": true
+				}
+			]
+		}
+	]
+}

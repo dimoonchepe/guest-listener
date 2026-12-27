@@ -1,0 +1,216 @@
+{
+	"source": "516f464cd6",
+	"color": "purple",
+	"icon": "bolt",
+	"kind": "route",
+	"started": "2026-12-20",
+	"finished": null,
+	"title": "Топ металла 2026 по ThatMetalBloke",
+	"goal": "Итоговый топ-20 металла 2026 года канала ThatMetalBloke",
+	"intro": "Итоговый топ-20 металла 2026 года канала ThatMetalBloke. Идём в порядке видео, обратным отсчётом: от №20 к №1. Финиш 🏁 — первое место автора.",
+	"stages": [],
+	"outro": "",
+	"steps": [
+		{
+			"slug": "2026-corrosion-of-conformity-good-god-baad-man",
+			"artist": "Corrosion Of Conformity",
+			"album": "Good God / Baad Man",
+			"year": 2026,
+			"cover": "2026-corrosion-of-conformity-good-god-baad-man.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2026-silvertomb-the-interpretation-of-nightmares",
+			"artist": "Silvertomb",
+			"album": "The Interpretation Of Nightmares",
+			"year": 2026,
+			"cover": "2026-silvertomb-the-interpretation-of-nightmares.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2026-down-volume-v",
+			"artist": "Down",
+			"album": "Volume V",
+			"year": 2026,
+			"cover": "2026-down-volume-v.jpg",
+			"score": "pass",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2026-disfear-the-last-nail",
+			"artist": "Disfear",
+			"album": "The Last Nail",
+			"year": 2026,
+			"cover": "2026-disfear-the-last-nail.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-enslaved-mid",
+			"artist": "Enslaved",
+			"album": "Mið",
+			"year": 2026,
+			"cover": "2026-enslaved-mid.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-cult-of-luna-in-the-shadow-of-your-shadow",
+			"artist": "Cult of Luna",
+			"album": "In the Shadow of Your Shadow",
+			"year": 2026,
+			"cover": "2026-cult-of-luna-in-the-shadow-of-your-shadow.jpg",
+			"score": "like",
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-deafheaven-at-work-in-the-fields-of-the-bomb",
+			"artist": "deafheaven",
+			"album": "At Work In The Fields Of The Bomb",
+			"year": 2026,
+			"cover": "2026-deafheaven-at-work-in-the-fields-of-the-bomb.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-loathe-a-stranger-to-you",
+			"artist": "Loathe",
+			"album": "A Stranger To You",
+			"year": 2026,
+			"cover": "2026-loathe-a-stranger-to-you.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-artificial-brain-antillia",
+			"artist": "Artificial Brain",
+			"album": "Antillia",
+			"year": 2026,
+			"cover": "2026-artificial-brain-antillia.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-hatebreed-fatal-paradox",
+			"artist": "Hatebreed",
+			"album": "Fatal Paradox",
+			"year": 2026,
+			"cover": "2026-hatebreed-fatal-paradox.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-hellripper-coronach",
+			"artist": "Hellripper",
+			"album": "Coronach",
+			"year": 2026,
+			"cover": "2026-hellripper-coronach.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-warning-rituals-of-shame",
+			"artist": "Warning",
+			"album": "Rituals of Shame",
+			"year": 2026,
+			"cover": "2026-warning-rituals-of-shame.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-godflesh-decay",
+			"artist": "Godflesh",
+			"album": "Decay",
+			"year": 2026,
+			"cover": "2026-godflesh-decay.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-mastodon-marrow-deep",
+			"artist": "Mastodon",
+			"album": "Marrow Deep",
+			"year": 2026,
+			"cover": "2026-mastodon-marrow-deep.jpg",
+			"score": "like",
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-immolation-descent",
+			"artist": "Immolation",
+			"album": "Descent",
+			"year": 2026,
+			"cover": "2026-immolation-descent.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-at-the-gates-the-ghost-of-a-future-dead",
+			"artist": "At the Gates",
+			"album": "The Ghost of a Future Dead",
+			"year": 2026,
+			"cover": "2026-at-the-gates-the-ghost-of-a-future-dead.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-sigh-goh-ka",
+			"artist": "Sigh",
+			"album": "Goh-Ka",
+			"year": 2026,
+			"cover": "2026-sigh-goh-ka.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-converge-love-is-not-enough",
+			"artist": "Converge",
+			"album": "Love Is Not Enough",
+			"year": 2026,
+			"cover": "2026-converge-love-is-not-enough.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-green-lung-necropolitan",
+			"artist": "Green Lung",
+			"album": "Necropolitan",
+			"year": 2026,
+			"cover": "2026-green-lung-necropolitan.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-neurosis-an-undying-love-for-a-burning-world",
+			"artist": "Neurosis",
+			"album": "An Undying Love for a Burning World",
+			"year": 2026,
+			"cover": "2026-neurosis-an-undying-love-for-a-burning-world.jpg",
+			"score": "like",
+			"done": false,
+			"post": false
+		}
+	],
+	"branches": []
+}

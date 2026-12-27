@@ -1,0 +1,216 @@
+{
+	"source": "de14fc1e5d",
+	"color": "blue",
+	"icon": "record",
+	"kind": "route",
+	"started": "2026-12-12",
+	"finished": null,
+	"title": "Лучшее 2026 по Deep Cuts",
+	"goal": "Итоговый топ-20 альбомов 2026 года канала Deep Cuts",
+	"intro": "Итоговый топ-20 альбомов 2026 года канала Deep Cuts. Идём в порядке видео, обратным отсчётом: от №20 к №1. Финиш 🏁 — первое место автора.",
+	"stages": [],
+	"outro": "",
+	"steps": [
+		{
+			"slug": "2026-my-wifes-an-angel-keep-honking-im-about-to-fucking-kill-myself",
+			"artist": "My Wife's an Angel",
+			"album": "Keep Honking I'm About to Fucking Kill Myself",
+			"year": 2026,
+			"cover": "2026-my-wifes-an-angel-keep-honking-im-about-to-fucking-kill-myself.jpg",
+			"score": "pass",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2026-american-football-american-football-lp4",
+			"artist": "American Football",
+			"album": "American Football (LP4)",
+			"year": 2026,
+			"cover": "2026-american-football-american-football-lp4.jpg",
+			"score": "ok",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2026-aldous-harding-train-on-the-island",
+			"artist": "Aldous Harding",
+			"album": "Train on the Island",
+			"year": 2026,
+			"cover": "2026-aldous-harding-train-on-the-island.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2026-my-new-band-believe-my-new-band-believe",
+			"artist": "My New Band Believe",
+			"album": "My New Band Believe",
+			"year": 2026,
+			"cover": "2026-my-new-band-believe-my-new-band-believe.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2026-adam-wiltzie-and-johann-johannsson-friendship-survival-guide",
+			"artist": "Adam Wiltzie & Jóhann Jóhannsson",
+			"album": "Friendship Survival Guide",
+			"year": 2026,
+			"cover": "2026-adam-wiltzie-and-johann-johannsson-friendship-survival-guide.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2026-armand-hammer-snakes-and-ladders",
+			"artist": "Armand Hammer",
+			"album": "Snakes & Ladders",
+			"year": 2026,
+			"cover": "2026-armand-hammer-snakes-and-ladders.jpg",
+			"score": "ok",
+			"done": true,
+			"post": true
+		},
+		{
+			"slug": "2026-slut-intent-slutworld",
+			"artist": "Slut Intent",
+			"album": "Slutworld",
+			"year": 2026,
+			"cover": "2026-slut-intent-slutworld.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-mastodon-marrow-deep",
+			"artist": "Mastodon",
+			"album": "Marrow Deep",
+			"year": 2026,
+			"cover": "2026-mastodon-marrow-deep.jpg",
+			"score": "like",
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-the-durutti-column-renascent",
+			"artist": "The Durutti Column",
+			"album": "Renascent",
+			"year": 2026,
+			"cover": "2026-the-durutti-column-renascent.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-nia-archives-emotional-junglist",
+			"artist": "Nia Archives",
+			"album": "Emotional Junglist",
+			"year": 2026,
+			"cover": "2026-nia-archives-emotional-junglist.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-suss-counting-sunsets",
+			"artist": "SUSS",
+			"album": "Counting Sunsets",
+			"year": 2026,
+			"cover": "2026-suss-counting-sunsets.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-zu-ferrum-siderum",
+			"artist": "Zu",
+			"album": "Ferrum Siderum",
+			"year": 2026,
+			"cover": "2026-zu-ferrum-siderum.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-boards-of-canada-inferno",
+			"artist": "Boards of Canada",
+			"album": "Inferno",
+			"year": 2026,
+			"cover": "2026-boards-of-canada-inferno.jpg",
+			"score": "like",
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-julianna-barwick-and-mary-lattimore-tragic-magic",
+			"artist": "Julianna Barwick & Mary Lattimore",
+			"album": "Tragic Magic",
+			"year": 2026,
+			"cover": "2026-julianna-barwick-and-mary-lattimore-tragic-magic.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-ed-obrien-blue-morpho",
+			"artist": "Ed O'Brien",
+			"album": "Blue Morpho",
+			"year": 2026,
+			"cover": "2026-ed-obrien-blue-morpho.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-immanuel-wilkins-live-at-the-village-vanguard",
+			"artist": "Immanuel Wilkins",
+			"album": "Live at the Village Vanguard",
+			"year": 2026,
+			"cover": "2026-immanuel-wilkins-live-at-the-village-vanguard.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-sam-slater-lunng",
+			"artist": "Sam Slater",
+			"album": "Lunng",
+			"year": 2026,
+			"cover": "2026-sam-slater-lunng.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-lrain-fata-morgana",
+			"artist": "L'Rain",
+			"album": "Fata Morgana",
+			"year": 2026,
+			"cover": "2026-lrain-fata-morgana.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-sunn-o-sunn-o",
+			"artist": "Sunn O)))",
+			"album": "Sunn O)))",
+			"year": 2026,
+			"cover": "2026-sunn-o-sunn-o.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		},
+		{
+			"slug": "2026-by-storm-my-ghosts-go-ghost",
+			"artist": "By Storm",
+			"album": "My Ghosts Go Ghost",
+			"year": 2026,
+			"cover": "2026-by-storm-my-ghosts-go-ghost.jpg",
+			"score": null,
+			"done": false,
+			"post": false
+		}
+	],
+	"branches": []
+}

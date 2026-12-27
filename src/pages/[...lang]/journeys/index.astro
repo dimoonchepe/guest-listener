@@ -1,0 +1,44 @@
+---
+import Base from '../../../layouts/Base.astro';
+import RouteIcon from '../../../components/RouteIcon.astro';
+import Cover from '../../../components/Cover.astro';
+import { getJourneys } from '../../../lib/data';
+import { date, href, langPaths, ui, type Lang } from '../../../lib/i18n';
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props as { lang: Lang };
+const t = ui[lang];
+const groups = Object.entries(Object.groupBy(await getJourneys(lang), (j) => j.status)) as ['active' | 'planned' | 'done', Awaited<ReturnType<typeof getJourneys>>][];
+---
+<Base lang={lang} path="journeys/" title={t.journeys} description={t.journeysLead}>
+	<h1>{t.journeys}</h1>
+	<p class="lead">{t.journeysLead}</p>
+	{groups.map(([status, items]) => (
+		<section>
+			<h2>{t[status]}</h2>
+			{items.map((j) => (
+				<article data-color={j.color}>
+					<div>
+						<h3><a class="plainlink" href={href(lang, `journeys/${j.slug}/`)}><RouteIcon icon={j.icon} color={j.color} /> {j.title}</a></h3>
+						<p lang={j.textLang}>{j.goal}</p>
+						<p class="muted">{t.progress(j.passed, j.total)}{j.finished && <>, {date(j.finished, lang)}</>}</p>
+					</div>
+					<div class="row">{j.steps.slice(0, 13).map((s) => {
+						const name = `${s.artist}, ${s.album}`;
+						return s.post
+							? <a href={href(lang, `albums/${s.slug}/`)} title={name}><Cover file={s.cover} size={64} alt={name} /></a>
+							: <span class:list={{ ahead: !s.done }} title={name}><Cover file={s.cover} size={64} alt={name} /></span>;
+					})}</div>
+				</article>
+			))}
+		</section>
+	))}
+</Base>
+<style>
+	h1 { font-size: clamp(2.3rem, 5vw, 3.75rem); font-weight: 600; padding-top: 1.5rem; } .lead { font-size: 1.2rem; max-width: 36em; margin-top: .8rem; }
+	section { margin-top: 3rem; }
+	article { border-top: 1px solid var(--line); padding: 1.4rem 0 1.6rem; margin-top: 1rem; } article + article { margin-top: 0; }
+	h3 { font-size: 1.7rem; margin-bottom: .35rem; } h3 a { display: inline-flex; gap: .6rem; align-items: center; }
+	.row { display: grid; grid-template-columns: repeat(13, minmax(0, 1fr)); gap: 6px; margin-top: 1rem; border-top: 4px solid var(--trail); padding-top: 6px; }
+	.ahead { opacity: .4; filter: saturate(.3); }
+	@media (max-width: 40rem) { .row { grid-template-columns: repeat(7, minmax(0, 1fr)); } .row > :nth-child(n + 8) { display: none; } }
+</style>
