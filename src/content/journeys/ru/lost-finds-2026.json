@@ -122,6 +122,16 @@
 			"post": true
 		},
 		{
+			"slug": "2026-urne-setting-fire-to-the-sky",
+			"artist": "URNE",
+			"album": "Setting Fire To The Sky",
+			"year": 2026,
+			"cover": "2026-urne-setting-fire-to-the-sky.jpg",
+			"score": "pass",
+			"done": true,
+			"post": true
+		},
+		{
 			"slug": "2025-marina-princess-of-power",
 			"artist": "MARINA",
 			"album": "PRINCESS OF POWER",
@@ -398,16 +408,6 @@
 			"year": 2026,
 			"cover": "2026-underscores-u.jpg",
 			"score": null,
-			"done": false,
-			"post": false
-		},
-		{
-			"slug": "2026-urne-setting-fire-to-the-sky",
-			"artist": "URNE",
-			"album": "Setting Fire To The Sky",
-			"year": 2026,
-			"cover": "2026-urne-setting-fire-to-the-sky.jpg",
-			"score": "ok",
 			"done": false,
 			"post": false
 		},
