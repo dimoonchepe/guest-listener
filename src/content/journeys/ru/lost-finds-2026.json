@@ -112,6 +112,16 @@
 			"post": true
 		},
 		{
+			"slug": "2026-blarf-film-scores-for-films-that-dont-exist",
+			"artist": "BLARF",
+			"album": "Film Scores for Films That Don’t Exist",
+			"year": 2026,
+			"cover": "2026-blarf-film-scores-for-films-that-dont-exist.jpg",
+			"score": "like",
+			"done": true,
+			"post": true
+		},
+		{
 			"slug": "2025-marina-princess-of-power",
 			"artist": "MARINA",
 			"album": "PRINCESS OF POWER",
@@ -178,16 +188,6 @@
 			"year": 2026,
 			"cover": "2026-big-big-train-woodcut.jpg",
 			"score": "like",
-			"done": false,
-			"post": false
-		},
-		{
-			"slug": "2026-blarf-film-scores-for-films-that-dont-exist",
-			"artist": "BLARF",
-			"album": "Film Scores for Films That Don’t Exist",
-			"year": 2026,
-			"cover": "2026-blarf-film-scores-for-films-that-dont-exist.jpg",
-			"score": null,
 			"done": false,
 			"post": false
 		},
