@@ -22,6 +22,13 @@ const t = ui[lang];
 			<h2>What the ratings mean</h2>
 		</>}
 		<ul class="scores">{(Object.keys(EMOJI) as (keyof typeof EMOJI)[]).map((k) => <li>{EMOJI[k]} {t.score[k]}</li>)}<li>💿 {t.owned}</li></ul>
+		{lang === 'ru' ? <>
+			<h2>Обложки</h2>
+			<p>Обложки принадлежат их авторам и лейблам и показаны здесь, чтобы было понятно, о каком альбоме речь. Если вы правообладатель и против, напишите <a href={href(lang, 'guestbook/')}>в гостевой</a>, и я уберу картинку.</p>
+		</> : <>
+			<h2>Album covers</h2>
+			<p>Album covers belong to their artists and labels and are shown here to identify the albums. If you hold the rights and object, leave a note in <a href={href(lang, 'guestbook/')}>the guestbook</a> and I'll take the image down.</p>
+		</>}
 	</div>
 </Base>
 <style>
