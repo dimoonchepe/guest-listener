@@ -79,25 +79,25 @@ const place = country(a.country, lang);
 <style>
 	article { display: grid; grid-template-columns: minmax(0, 25rem) minmax(0, 1fr); gap: 3rem; padding-top: 1.5rem; }
 	.art { position: sticky; top: 1.5rem; align-self: start; }
-	h1 { font-size: clamp(2.1rem, 4.4vw, 3.3rem); font-weight: 600; line-height: .98; margin-top: -.08em; }
-	.by { font-size: 1.4rem; margin-top: .5rem; }
+	h1 { }
+	.by { font-size: 1.125rem; margin-top: .5rem; }
 	.facts { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; margin: 1rem 0 1.8rem; }
-	.body > .prose { font-size: 1.25rem; }
+	.body > .prose { font-size: 1.125rem; }
 	.pending { background: var(--sheet); border-left: 4px solid var(--track); padding: .6rem .9rem; margin-bottom: 1.4rem; }
 	.listen { display: flex; flex-wrap: wrap; gap: .5rem 1.8rem; margin-top: 1.5rem; font-weight: 600; } .invite { font-weight: 400; color: var(--muted); }
 	.notes { margin-top: 3rem; padding: 1.5rem 1.6rem 1.75rem; background: var(--sheet); }
-	.notes h2 { font-size: 1.5rem; } .title { display: flex; align-items: center; gap: .3rem; position: relative; }
+	.notes h2 { font-size: 1.0625rem; } .title { display: flex; align-items: center; gap: .3rem; position: relative; }
 	.hint button { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; padding: 0; border: 0; background: none; color: var(--muted); cursor: help; } .hint button:hover { color: var(--ink); }
-	.hint [role='tooltip'] { position: absolute; left: 0; top: calc(100% + .3rem); z-index: 2; width: min(100%, 24rem); padding: .7rem .9rem; background: var(--deep); border: 1px solid var(--track); border-radius: 4px; font-size: 1rem; line-height: 1.45; visibility: hidden; }
+	.hint [role='tooltip'] { position: absolute; left: 0; top: calc(100% + .3rem); z-index: 2; width: min(100%, 24rem); padding: .7rem .9rem; background: var(--deep); border: 1px solid var(--track); border-radius: 4px; font-size: .9375rem; line-height: 1.45; visibility: hidden; }
 	.hint:hover [role='tooltip'], .hint:focus-within [role='tooltip'], .hint.open [role='tooltip'] { visibility: visible; } .hint.shut [role='tooltip'] { visibility: hidden !important; }
-	.notes h3 { font-size: 1.2rem; margin: 1.4rem 0 .35rem; }
+	.notes h3 { font-size: 1rem; margin: 1.4rem 0 .35rem; }
 	.prose2 :global(> * + *) { margin-top: .75em; } .prose2 :global(ul) { list-style: disc; padding-left: 1.2em; }
 	.prose :global(> * + *) { margin-top: 1em; } .prose2 :global(p), .prose :global(p) { margin-bottom: 0; }
 	.trail { margin-top: 3.5rem; padding-top: 1.4rem; border-top: 5px solid var(--trail); }
-	.trail h2 { font-size: 1.5rem; } .trail h2 a { display: inline-flex; gap: .5rem; align-items: center; } .trail h2 span { font: 400 1.0625rem var(--font); margin-left: .5rem; }
+	.trail h2 { font-size: 1.0625rem; } .trail h2 a { display: inline-flex; gap: .5rem; align-items: center; } .trail h2 span { font: 400 .9375rem var(--font); margin-left: .5rem; }
 	.ends { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 1.1rem; }
 	.ends > div { display: flex; gap: .9rem; align-items: center; } .after { grid-column: 2; flex-direction: row-reverse; text-align: right; }
 	.thumb { width: 72px; flex: none; }
-	@media (max-width: 52rem) { article { grid-template-columns: 1fr; gap: 1.5rem; } .art { position: static; max-width: 25rem; } .body > .prose { font-size: 1.15rem; } }
+	@media (max-width: 52rem) { article { grid-template-columns: 1fr; gap: 1.5rem; } .art { position: static; max-width: 25rem; } .body > .prose { font-size: 1.0625rem; } }
 	@media (max-width: 34rem) { .notes { margin-inline: -1.25rem; padding-inline: 1.25rem; } .ends { grid-template-columns: 1fr; } .after { grid-column: 1; flex-direction: row; text-align: left; } }
 </style>

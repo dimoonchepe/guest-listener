@@ -11,6 +11,7 @@ const plural = (n: number, one: string, few: string, many: string) => `${n} ${{ 
 export const ui = {
 	en: {
 		site: 'Guest Listener',
+		banner: 'A person in headphones and socks stands before a door set among album covers. The door is ajar, and warm light from another world falls through it.',
 		tagline: 'Visiting albums whole, one world at a time.',
 		description: 'Short notes on every album I listen to, tied together by routes through genres and lists.',
 		albums: 'Albums', journeys: 'Routes', about: 'About', guestbook: 'Guestbook', skip: 'Skip to content', other: 'По-русски',
@@ -30,6 +31,7 @@ export const ui = {
 	},
 	ru: {
 		site: 'Guest Listener',
+		banner: 'Человек в наушниках и носках стоит перед дверью в ряду обложек. Дверь приоткрыта, и из другого мира падает тёплый свет.',
 		tagline: 'Прихожу в альбомы целиком, мир за миром.',
 		description: 'Короткие заметки обо всех прослушанных альбомах, связанные маршрутами по жанрам и спискам.',
 		albums: 'Альбомы', journeys: 'Маршруты', about: 'О блоге', guestbook: 'Гостевая', skip: 'К содержанию', other: 'In English',

@@ -2,27 +2,31 @@
 :root {
 	--paper: #1c1b1a; --sheet: #282726; --deep: #100f0f; --ink: #cfcec4; --bright: #f2f0e5; --muted: #9e9c94; --line: #343331; --track: #575653; --link: #3aa99f;
 	--red: #d14d41; --orange: #da702c; --yellow: #d0a215; --green: #879a39; --cyan: #3aa99f; --blue: #4385be; --purple: #8b7ec8; --magenta: #ce5d97; --bone: #b7b5ac;
-	--font: 'Jost Variable', 'Jost', 'Century Gothic', sans-serif;
+	--font: 'PT Sans', 'Segoe UI', sans-serif; /* интерфейс */
+	--read: var(--font); /* отзывы */
+	--head: var(--font); --head-weight: 700; /* заголовки; у PT Sans только 400 и 700 */
+	--h1: clamp(1.75rem, 3vw, 2.4rem);
 	color-scheme: dark;
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 1rem; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.125rem/1.5 var(--font); overflow-wrap: break-word; }
+body { margin: 0; overflow-x: clip; background: var(--paper); color: var(--ink); font: 400 1rem/1.5 var(--font); overflow-wrap: break-word; }
 img { display: block; max-width: 100%; height: auto; }
 a { color: var(--link); text-underline-offset: .18em; text-decoration-thickness: 1px; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; border-radius: 2px; }
 h1, h2, h3, p { margin: 0; }
-h1, h2, h3, h4 { color: var(--bright); font-family: var(--font); font-weight: 600; line-height: 1.12; letter-spacing: -.01em; text-wrap: balance; }
-h2 { font-size: 1.75rem; }
+h1, h2, h3, h4 { color: var(--bright); font-family: var(--head); font-weight: var(--head-weight); line-height: 1.2; text-wrap: balance; }
+h1 { font-size: var(--h1); }
+h2 { font-size: 1.3rem; }
 ul, ol { margin: 0; padding: 0; list-style: none; }
 .wrap { width: min(100% - 2.5rem, 68rem); margin-inline: auto; }
 .muted { color: var(--muted); }
-.prose { font: 400 1.1875rem/1.6 var(--font); max-width: 36em; }
+.prose { font: 400 1.0625rem/1.65 var(--read); max-width: 36em; }
 .prose > * + * { margin-top: 1em; }
 .prose ul { list-style: disc; padding-left: 1.2em; }
 .prose li + li { margin-top: .4em; }
-.small { font: 400 1.0625rem/1.55 var(--font); max-width: 40em; }
+.small { font: 400 .9375rem/1.6 var(--font); max-width: 40em; }
 .plainlink { color: inherit; text-decoration: none; }
 .plainlink:hover { text-decoration: underline; }
 .skip { position: absolute; left: -999px; }

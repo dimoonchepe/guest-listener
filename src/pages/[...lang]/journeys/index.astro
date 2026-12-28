@@ -34,10 +34,10 @@ const groups = Object.entries(Object.groupBy(await getJourneys(lang), (j) => j.s
 	))}
 </Base>
 <style>
-	h1 { font-size: clamp(2.3rem, 5vw, 3.75rem); font-weight: 600; padding-top: 1.5rem; } .lead { font-size: 1.2rem; max-width: 36em; margin-top: .8rem; }
+	h1 { padding-top: 1.5rem; } .lead { font-size: 1.0625rem; max-width: 36em; margin-top: .8rem; }
 	section { margin-top: 3rem; }
 	article { border-top: 1px solid var(--line); padding: 1.4rem 0 1.6rem; margin-top: 1rem; } article + article { margin-top: 0; }
-	h3 { font-size: 1.7rem; margin-bottom: .35rem; } h3 a { display: inline-flex; gap: .6rem; align-items: center; }
+	h3 { font-size: 1.2rem; margin-bottom: .35rem; } h3 a { display: inline-flex; gap: .6rem; align-items: center; }
 	.row { display: grid; grid-template-columns: repeat(13, minmax(0, 1fr)); gap: 6px; margin-top: 1rem; border-top: 4px solid var(--trail); padding-top: 6px; }
 	.ahead { opacity: .4; filter: saturate(.3); }
 	@media (max-width: 40rem) { .row { grid-template-columns: repeat(7, minmax(0, 1fr)); } .row > :nth-child(n + 8) { display: none; } }

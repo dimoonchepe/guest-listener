@@ -1,6 +1,7 @@
 ---
-import '@fontsource-variable/jost/wght.css';
-import '@fontsource-variable/jost/wght-italic.css';
+import '@fontsource/pt-sans/400.css';
+import '@fontsource/pt-sans/400-italic.css';
+import '@fontsource/pt-sans/700.css';
 import '../styles/global.css';
 import { href, ui, type Lang } from '../lib/i18n';
 interface Props { lang: Lang; path?: string; title?: string; description?: string; image?: string; pending?: boolean; type?: string }
@@ -44,12 +45,12 @@ const current = path.startsWith('albums/') ? '' : path.startsWith('journeys/') ?
 </html>
 <style>
 	header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .4rem 2rem; padding: 1.4rem 0 1.2rem; }
-	.name { font: 600 1.45rem/1 var(--font); }
+	.name { font: var(--head-weight) 1.2rem/1 var(--head); }
 	nav { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; }
 	nav a { color: var(--ink); text-decoration: none; padding: .25rem 0; border-bottom: 3px solid transparent; }
 	nav a:hover { border-color: var(--track); } nav a[aria-current] { border-color: var(--ink); }
 	nav .lang { color: var(--link); }
-	@media (max-width: 34rem) { header { position: relative; } nav { gap: .3rem 1.05rem; font-size: 1.0625rem; } nav .lang { position: absolute; right: 0; top: 1.25rem; } }
+	@media (max-width: 34rem) { header { position: relative; } nav { gap: .3rem 1.05rem; } nav .lang { position: absolute; right: 0; top: 1.25rem; } }
 	main { padding-bottom: 5rem; }
 	footer { border-top: 1px solid var(--line); padding: 1.25rem 0 2.5rem; }
 </style>

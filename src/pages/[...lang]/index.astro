@@ -1,4 +1,8 @@
 ---
+import { getImage } from 'astro:assets';
+import banner from '../../assets/banner.png';
+import bannerSmall from '../../assets/banner-small.png';
+import bannerShare from '../../assets/banner-share.jpg';
 import Base from '../../layouts/Base.astro';
 import RouteIcon from '../../components/RouteIcon.astro';
 import Cover from '../../components/Cover.astro';
@@ -13,8 +17,14 @@ const bySlug = new Map(journeys.map((j) => [j.slug, j]));
 const days = Object.entries(Object.groupBy(albums, (a) => a.date.toISOString().slice(0, 10)));
 const active = journeys.filter((j) => j.status === 'active');
 const used = journeys.filter((j) => albums.some((a) => a.journeys.includes(j.slug)));
+const wide = await getImage({ src: banner, format: 'webp', quality: 88, width: banner.width });
+const small = await getImage({ src: bannerSmall, format: 'webp', quality: 88, width: bannerSmall.width });
 ---
-<Base lang={lang}>
+<Base lang={lang} image={bannerShare.src}>
+	<picture class="banner">
+		<source media="(max-width: 40rem)" srcset={small.src} width={bannerSmall.width} height={bannerSmall.height} />
+		<img src={wide.src} width={banner.width} height={banner.height} alt={t.banner} fetchpriority="high" />
+	</picture>
 	<h1>{t.tagline}</h1>
 	<section aria-labelledby="now">
 		<h2 id="now">{t.nowOn}</h2>
@@ -76,21 +86,26 @@ const used = journeys.filter((j) => albums.some((a) => a.journeys.includes(j.slu
 	if (location.hash) apply(location.hash.slice(1));
 </script>
 <style>
-	h1 { font-size: clamp(2rem, 4.6vw, 3.4rem); font-weight: 600; max-width: 21em; padding: clamp(1.5rem, 5vw, 3.5rem) 0 clamp(2.2rem, 5vw, 3.6rem); }
+	h1 { max-width: 21em; padding: 1.6rem 0 clamp(2.2rem, 5vw, 3.6rem); }
+	/* шире колонки сайта; края растворяются в фоне */
+	.banner { display: block; width: min(100vw, 94rem); margin-left: 50%; transform: translateX(-50%); }
+	.banner img { width: 100%; height: clamp(17rem, 31vw, 28rem); object-fit: cover; object-position: 50% 78%;
+		mask-image: linear-gradient(90deg, transparent, #000 16% 84%, transparent), linear-gradient(transparent, #000 22% 74%, transparent); mask-composite: intersect; }
+	@media (max-width: 40rem) { .banner img { height: auto; aspect-ratio: 610 / 447; object-position: 50% 50%; mask-image: linear-gradient(90deg, transparent, #000 12% 88%, transparent), linear-gradient(transparent, #000 12% 80%, transparent); } h1 { padding-top: .8rem; } }
 	.strips { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 0 3.5rem; margin-top: 1.1rem; }
 	section + section { margin-top: 4rem; }
 	.bar { display: flex; align-items: baseline; gap: 1rem; }
 	.filters { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.1rem 0 .5rem; } .filters[hidden] { display: none; }
-	button { font: 500 1rem/1.2 var(--font); color: var(--ink); background: none; border: 1px solid var(--track); border-radius: 3px; padding: .5rem .75rem; cursor: pointer; display: inline-flex; gap: .45rem; align-items: center; }
+	button { font: 400 .9375rem/1.2 var(--font); color: var(--ink); background: none; border: 1px solid var(--track); border-radius: 3px; padding: .5rem .75rem; cursor: pointer; display: inline-flex; gap: .45rem; align-items: center; }
 	button:hover { background: var(--sheet); } button[aria-pressed='true'] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 	.day { display: grid; grid-template-columns: 9rem 1fr; gap: 0 1.5rem; border-top: 1px solid var(--line); padding: 1.6rem 0; margin-top: 1rem; } .day + .day { margin-top: 0; } .day[hidden] { display: none; }
-	.when { font: 500 1.125rem/1.3 var(--font); position: sticky; top: 1rem; align-self: start; }
+	.when { font: 400 .9375rem/1.6 var(--font); position: sticky; top: 1rem; align-self: start; }
 	article { display: grid; grid-template-columns: 176px 1fr; gap: 1.5rem; align-items: start; } article[hidden] { display: none; }
 	article:not([hidden]) ~ article { margin-top: 2.2rem; }
-	h4 { font: 600 1.75rem/1.05 var(--font); margin: 0 0 .2rem; text-wrap: balance; } .by { font-size: 1.1rem; }
-	.excerpt { font: 400 1.0625rem/1.55 var(--font); margin: .6rem 0 .7rem; max-width: 36em; }
-	.foot { display: flex; flex-wrap: wrap; gap: .2rem 1.3rem; } .foot a { display: inline-flex; gap: .4rem; align-items: center; }
+	h4 { font-size: 1.3rem; margin: 0 0 .2rem; text-wrap: balance; } .by { font-size: 1rem; }
+	.excerpt { font: 400 1rem/1.6 var(--read); margin: .6rem 0 .7rem; max-width: 36em; }
+	.foot { font-size: .9375rem; display: flex; flex-wrap: wrap; gap: .2rem 1.3rem; } .foot a { display: inline-flex; gap: .4rem; align-items: center; }
 	#count { white-space: nowrap; }
 	@media (max-width: 48rem) { .day { grid-template-columns: 1fr; gap: 1rem; } .when { position: static; } }
-	@media (max-width: 34rem) { article { grid-template-columns: 96px 1fr; gap: 1rem; } h4 { font-size: 1.4rem; } .excerpt { font-size: 1rem; } }
+	@media (max-width: 34rem) { article { grid-template-columns: 96px 1fr; gap: 1rem; } h4 { font-size: 1.125rem; } .excerpt { font-size: 1rem; } }
 </style>

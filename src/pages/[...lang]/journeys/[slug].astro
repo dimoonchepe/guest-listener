@@ -18,7 +18,7 @@ const heard = j.steps.filter((s) => s.done), ahead = j.steps.filter((s) => !s.do
 <Base lang={lang} path={`journeys/${j.slug}/`} title={j.title} description={j.goal} pending={j.textLang !== lang}>
 	<div class="page" data-color={j.color}>
 		<header>
-			<RouteIcon icon={j.icon} color={j.color} size={3.2} />
+			<RouteIcon icon={j.icon} color={j.color} size={2.5} />
 			<div>
 				<h1>{j.title}</h1>
 				<p class="goal" lang={j.textLang}>{j.goal}</p>
@@ -50,8 +50,8 @@ const heard = j.steps.filter((s) => s.done), ahead = j.steps.filter((s) => !s.do
 </Base>
 <style>
 	header { display: flex; gap: 1.3rem; align-items: flex-start; padding: 1.5rem 0 0; }
-	h1 { font-size: clamp(2rem, 4.4vw, 3.3rem); font-weight: 600; line-height: .98; margin-top: -.06em; }
-	.goal { font-size: 1.25rem; margin-top: .7rem; } .meta { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; margin-top: .6rem; }
+	h1 { }
+	.goal { font-size: 1.0625rem; margin-top: .7rem; } .meta { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; margin-top: .6rem; }
 	.intro, .outro { margin-top: 2rem; } .outro { background: var(--sheet); padding: 1.5rem 1.6rem 1.75rem; } .outro h2 { margin-bottom: .7rem; }
 	.prose :global(p) { margin: 0; } .prose :global(p + p) { margin-top: 1em; }
 	.trail { margin-top: 3rem; --x: 9px; }

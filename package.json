@@ -18,7 +18,7 @@
   "dependencies": {
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
-    "@fontsource-variable/jost": "^6.0.0",
+    "@fontsource/pt-sans": "^6.0.0",
     "astro": "^7.5.3",
     "json5": "^2.2.3",
     "marked": "^18.4.4",

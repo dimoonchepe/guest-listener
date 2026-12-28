@@ -30,7 +30,7 @@ The notes live in my [Obsidian](https://obsidian.md) vault, and the blog grows o
 3. Another script checks the translations against the originals.
 4. A push to `main` builds the site and publishes it to GitHub Pages.
 
-It's a static site built with [Astro](https://astro.build), with the [Flexoki](https://stephango.com/flexoki) palette and the [Jost](https://indestructibletype.com/Jost.html) typeface.
+It's a static site built with [Astro](https://astro.build), with the [Flexoki](https://stephango.com/flexoki) palette and the [PT Sans](https://www.paratype.com/fonts/pt/pt-sans) typeface.
 
 ## Running it locally
 

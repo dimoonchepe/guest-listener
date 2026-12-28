@@ -97,20 +97,20 @@ const g = {
 	.guestbooks___input-container label { font-weight: 500; }
 	#guestbooks___guestbook-form input:not([type='checkbox']), #guestbooks___guestbook-form textarea { width: 100%; font: inherit; color: var(--ink); background: var(--deep); border: 1px solid var(--track); border-radius: 3px; padding: .6rem .75rem; resize: vertical; }
 	#guestbooks___guestbook-form ::placeholder { color: var(--muted); opacity: 1; }
-	#guestbooks___guestbook-form button { justify-self: start; font: 600 1.0625rem/1.2 var(--font); color: var(--paper); background: var(--ink); border: 0; border-radius: 3px; padding: .75rem 1.2rem; cursor: pointer; }
+	#guestbooks___guestbook-form button { justify-self: start; font: 600 1rem/1.2 var(--font); color: var(--paper); background: var(--ink); border: 0; border-radius: 3px; padding: .75rem 1.2rem; cursor: pointer; }
 	#guestbooks___guestbook-form button:hover { background: var(--bright); } #guestbooks___guestbook-form button:disabled { opacity: .55; cursor: progress; }
 	#guestbooks___error-message:not(:empty) { border-left: 4px solid var(--red); padding-left: .8rem; }
 	#guestbooks___success-message:not(:empty) { border-left: 4px solid var(--green); padding-left: .8rem; white-space: pre-line; }
 	.guestbook-message { padding: 1.1rem 0; border-top: 1px solid var(--line); }
-	.guestbook-message p { margin: 0; } .guestbook-message b { font-weight: 600; color: var(--bright); } .guestbook-message b a { color: inherit; } .guestbook-message small { font-size: 1rem; color: var(--muted); }
-	.guestbook-message blockquote { margin: .35rem 0 0; white-space: pre-line; overflow-wrap: anywhere; max-width: 36em; }
+	.guestbook-message p { margin: 0; } .guestbook-message b { font-weight: 600; color: var(--bright); } .guestbook-message b a { color: inherit; } .guestbook-message small { font-size: .9375rem; color: var(--muted); }
+	.guestbook-message blockquote { margin: .35rem 0 0; white-space: pre-line; overflow-wrap: anywhere; max-width: 36em; font-family: var(--read); }
 	.guestbook-message-reply { margin: 1rem 0 0; padding: 0 0 0 1rem; border-top: 0; border-left: 4px solid var(--orange); }
 	.guestbooks___load-more { font: 500 1rem/1.2 var(--font); color: var(--ink); background: none; border: 1px solid var(--track); border-radius: 3px; padding: .5rem .75rem; cursor: pointer; }
 </style>
 <style>
-	h1 { font-size: clamp(2.1rem, 4.4vw, 3.3rem); font-weight: 600; padding-top: 1.5rem; }
-	.lead { font-size: 1.2rem; max-width: 34em; margin-top: .8rem; }
+	h1 { padding-top: 1.5rem; }
+	.lead { font-size: 1.0625rem; max-width: 34em; margin-top: .8rem; }
 	.cols { display: grid; grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); gap: 3rem 4rem; margin-top: 2.5rem; align-items: start; }
-	section h2 { margin-bottom: 1rem; } .note, .powered { font-size: 1rem; } .powered { margin-top: 2rem; }
+	section h2 { margin-bottom: 1rem; } .note, .powered { font-size: .9375rem; } .powered { margin-top: 2rem; }
 	@media (max-width: 52rem) { .cols { grid-template-columns: minmax(0, 1fr); } }
 </style>
