@@ -4,7 +4,7 @@
 
 Albums have guest musicians. I'm the guest who listens: I step into a world someone has made, stay until the last note, and write down what it was like in there.
 
-**Read it: [dimoonchepe.github.io/guest-listener](https://dimoonchepe.github.io/guest-listener/)** (also [in Russian](https://dimoonchepe.github.io/guest-listener/ru/))
+**Read it: [music.chubarada.fyi](https://music.chubarada.fyi/)** (also [in Russian](https://music.chubarada.fyi/ru/))
 
 ![The home page: four listening routes with their progress, and the listening diary below](docs/screenshot.png)
 
@@ -15,7 +15,7 @@ Albums have guest musicians. I'm the guest who listens: I step into a world some
 - **Background.** Facts about the album and what critics say, kept apart from my own words.
 - **Two languages.** Everything is in English and Russian.
 
-You can follow along by RSS: [English](https://dimoonchepe.github.io/guest-listener/rss.xml), [Russian](https://dimoonchepe.github.io/guest-listener/ru/rss.xml).
+You can follow along by RSS: [English](https://music.chubarada.fyi/rss.xml), [Russian](https://music.chubarada.fyi/ru/rss.xml).
 
 ## Who writes what
 
@@ -41,7 +41,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:4321/guest-listener/.
+Then open http://localhost:4321/.
 
 The site builds from the content in this repository, so you don't need the vault. `npm run sync` does need it, and it expects my note structure, so treat it as an example rather than a ready-made tool.
 
