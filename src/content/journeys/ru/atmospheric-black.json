@@ -108,9 +108,9 @@
 			"album": "Wanderers: Astrology of the Nine",
 			"year": 2020,
 			"cover": "2020-spectral-lore-and-mare-cognitum-wanderers-astrology-of-the-nine.jpg",
-			"score": null,
-			"done": false,
-			"post": false
+			"score": "like",
+			"done": true,
+			"post": true
 		},
 		{
 			"slug": "2026-miserere-luminis-sidera",
