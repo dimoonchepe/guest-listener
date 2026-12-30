@@ -8,8 +8,10 @@ score: pass
 owned: false
 journeys:
   - lost-finds-2026
-country: null
-tags: []
+country: 🇬🇧UK
+tags:
+  - progressive
+  - metal
 url: https://music.youtube.com/playlist?list=OLAK5uy_kN0NYOmDJsY5StXs0sScsvDc5glvPRMes
 cover: 2026-urne-setting-fire-to-the-sky.jpg
 source: 87a631866d

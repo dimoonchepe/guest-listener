@@ -77,9 +77,9 @@
 			"album": "Slutworld",
 			"year": 2026,
 			"cover": "2026-slut-intent-slutworld.jpg",
-			"score": null,
-			"done": false,
-			"post": false
+			"score": "ok",
+			"done": true,
+			"post": true
 		},
 		{
 			"slug": "2026-mastodon-marrow-deep",
